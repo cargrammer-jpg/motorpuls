@@ -1,82 +1,42 @@
 {
-  "updated": "2026-11-30T12:56+01:00",
+  "updated": "2026-12-07T12:58+01:00",
   "source": "umami",
   "articles": [
     {
       "slug": "vw-12-euro-per-bil-tesla-cam",
-      "views": 7
-    },
-    {
-      "slug": "formansvarde-elbil-2027-per-modell",
-      "views": 4
-    },
-    {
-      "slug": "byd-privatleasing-black-week",
       "views": 3
-    },
-    {
-      "slug": "polestar-3-arn-havning-ombordladdare",
-      "views": 2
-    },
-    {
-      "slug": "bmw-m3-el-fyra-motorer",
-      "views": 2
-    },
-    {
-      "slug": "e4-forbifart-stockholm-oppnar-6-december",
-      "views": 2
-    },
-    {
-      "slug": "euro-ncap-nissan-leaf-fyra-stjarnor-skoda-peaq",
-      "views": 2
-    },
-    {
-      "slug": "f1-v8-2030-overens-fia",
-      "views": 2
-    },
-    {
-      "slug": "goteborg-cykeloverfarter-vajningsplikt",
-      "views": 2
-    },
-    {
-      "slug": "horse-w40-v8-lotus-type-135-skovde",
-      "views": 2
-    },
-    {
-      "slug": "koenigsegg-65-equity-partners-14-miljarder",
-      "views": 2
-    },
-    {
-      "slug": "konsumentkreditlag-billan-20-november",
-      "views": 2
-    },
-    {
-      "slug": "lamborghini-diablo-djavulen-chrysler",
-      "views": 2
     },
     {
       "slug": "porsche-macan-bensin-namn-2028",
       "views": 2
     },
     {
-      "slug": "sista-koenigsegg-jesko-125-medvedev",
+      "slug": "ferrari-f40-sista-enzo-ferrari",
       "views": 2
     },
     {
-      "slug": "sms-vem-ager-fordonet-49-ore-2027",
+      "slug": "formansvarde-elbil-2027-per-modell",
       "views": 2
     },
     {
-      "slug": "tesla-cybercab-privat-299-dollar-manad",
+      "slug": "besiktning-bil-intervall-korforbud",
       "views": 2
     },
     {
-      "slug": "tesla-fsd-sverige-eu-omrostning-december",
-      "views": 2
+      "slug": "f1-v8-2030-overens-fia",
+      "views": 1
     },
     {
-      "slug": "tesla-model-y-utan-ratt-pedaler",
-      "views": 2
+      "slug": "fartkameror-119000-boter-21-nya-kameror",
+      "views": 1
+    },
+    {
+      "slug": "hedin-slutar-salja-byd-arsskiftet",
+      "views": 1
+    },
+    {
+      "slug": "horse-w40-v8-lotus-type-135-skovde",
+      "views": 1
     },
     {
       "slug": "hvo100-reduktionsplikten-utredning-2031",
@@ -91,27 +51,7 @@
       "views": 1
     },
     {
-      "slug": "koenigsegg-cc850-aterkallelse-parkeringsbroms",
-      "views": 1
-    },
-    {
-      "slug": "korkortsavgift-hojs-2027",
-      "views": 1
-    },
-    {
-      "slug": "laddkostnad-elbil-hemma-supercharger",
-      "views": 1
-    },
-    {
-      "slug": "mclaren-f1-mittensits-le-mans",
-      "views": 1
-    },
-    {
       "slug": "mest-salda-elbilen-inte-tesla",
-      "views": 1
-    },
-    {
-      "slug": "antonelli-yngste-varldsmastare-f1",
       "views": 1
     },
     {
@@ -119,23 +59,7 @@
       "views": 1
     },
     {
-      "slug": "polestar-ombildas-nederlanderna-goteborg",
-      "views": 1
-    },
-    {
-      "slug": "polisens-radarbilar-hela-sverige",
-      "views": 1
-    },
-    {
       "slug": "privatleasing-passerar-kop-52-procent",
-      "views": 1
-    },
-    {
-      "slug": "road-works-warning-vagarbete-varning-bilen",
-      "views": 1
-    },
-    {
-      "slug": "stellantis-aterkallelse-dorrar-last-krock",
       "views": 1
     },
     {
@@ -143,23 +67,7 @@
       "views": 1
     },
     {
-      "slug": "tesla-cybertruck-avvecklas-cybercab",
-      "views": 1
-    },
-    {
-      "slug": "tesla-laddkarta-2026-44-1-europa",
-      "views": 1
-    },
-    {
       "slug": "tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60",
-      "views": 1
-    },
-    {
-      "slug": "tesla-roadster-avtackad-produktion-2028",
-      "views": 1
-    },
-    {
-      "slug": "tesla-semi-brand-i-880-hayward",
       "views": 1
     },
     {
@@ -167,27 +75,11 @@
       "views": 1
     },
     {
-      "slug": "toyota-celica-rally-vm-oliver-solberg-2027",
-      "views": 1
-    },
-    {
-      "slug": "vinterdack-vad-galler",
-      "views": 1
-    },
-    {
-      "slug": "volkswagen-golf-hybrid-pris-id-golf-pausas",
+      "slug": "vinterdack-bot-dubbdacksforbud-stockholm",
       "views": 1
     },
     {
       "slug": "volvo-ex90-akutbil-bromsfel-drammen",
-      "views": 1
-    },
-    {
-      "slug": "volvo-forsaljning-ras-oktober-2026",
-      "views": 1
-    },
-    {
-      "slug": "adac-nodbroms-barn-reflexer",
       "views": 1
     },
     {
@@ -199,7 +91,7 @@
       "views": 1
     },
     {
-      "slug": "yangwang-u9-xtreme-503-kmh",
+      "slug": "adac-nodbroms-barn-reflexer",
       "views": 1
     },
     {
@@ -207,23 +99,7 @@
       "views": 1
     },
     {
-      "slug": "bensin-diesel-3-kronor-dyrare-1-december",
-      "views": 1
-    },
-    {
-      "slug": "bensinpris-sanks-1589",
-      "views": 1
-    },
-    {
-      "slug": "besiktning-bil-intervall-korforbud",
-      "views": 1
-    },
-    {
-      "slug": "bmw-ix3-m60-highway-assistant-sverige",
-      "views": 1
-    },
-    {
-      "slug": "bmw-m3-e30-homologering-dtm",
+      "slug": "bensinpumpar-for-lite-bransle-sverige",
       "views": 1
     },
     {
@@ -231,31 +107,15 @@
       "views": 1
     },
     {
-      "slug": "aston-martin-valhalla-spider",
+      "slug": "e4-forbifart-stockholm-oppnar-6-december",
       "views": 1
     },
     {
-      "slug": "byd-ti7-land-rover-defender-razzia",
-      "views": 1
-    },
-    {
-      "slug": "chery-tiggo-2-noll-stjarnor-latin-ncap",
+      "slug": "ecobest-laddforluster-volvo-ex60-tesla-model-y",
       "views": 1
     },
     {
       "slug": "elbilspremien-avslag-naturvardsverket",
-      "views": 1
-    },
-    {
-      "slug": "eu-dorrhandtag-mekanisk-oppnare-ex60-tesla",
-      "views": 1
-    },
-    {
-      "slug": "fartkameror-119000-boter-21-nya-kameror",
-      "views": 1
-    },
-    {
-      "slug": "arets-bil-2027-bara-elbilar-volvo-ex60",
       "views": 1
     }
   ]
