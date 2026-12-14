@@ -6,8 +6,68 @@
   <link>https://motorpuls.se/</link>
   <description>Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Sat, 28 Nov 2026 07:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 07:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>BYD förhandlar om att köpa en bilfabrik i Frankrike</title>
+    <link>https://motorpuls.se/artikel/byd-hambach-fabrik-frankrike/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/byd-hambach-fabrik-frankrike/</guid>
+    <pubDate>Mon, 14 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Elbil</category>
+    <description>BYD förhandlar med Ineos om att köpa bilfabriken i Hambach i Frankrike. Enligt Le Monde kan affären bli klar under första kvartalet 2027 och tillverkningen starta före utgången av 2027.</description>
+    <enclosure url="https://motorpuls.se/img/og/byd-hambach-fabrik-frankrike.jpg" length="113186" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/byd-hambach-fabrik-frankrike.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="113186"/>
+  </item>
+  <item>
+    <title>EU föreslår paus i skärpta utsläppsregler för laddhybrider till 2030</title>
+    <link>https://motorpuls.se/artikel/eu-laddhybrider-utslapp-2030/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/eu-laddhybrider-utslapp-2030/</guid>
+    <pubDate>Sun, 13 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Elbil</category>
+    <description>EU-kommissionen vill att laddhybrider med minst 80 kilometers elräckvidd ska räknas med 2025 års metod till 2030. Det håller nere de officiella utsläppen, som styr fordonsskatten i Sverige.</description>
+    <enclosure url="https://motorpuls.se/img/og/eu-laddhybrider-utslapp-2030.jpg" length="115149" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/eu-laddhybrider-utslapp-2030.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="115149"/>
+  </item>
+  <item>
+    <title>Teslas taxi utan ratt kör betalande resenärer i Miami för 5 dollar</title>
+    <link>https://motorpuls.se/artikel/tesla-cybercab-miami-5-dollar/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/tesla-cybercab-miami-5-dollar/</guid>
+    <pubDate>Sat, 12 Dec 2026 18:00:00 +0100</pubDate>
+    <category>Tesla</category>
+    <description>Tesla öppnade den 10 december sin taxitjänst med Cybercab, bilen utan ratt och pedaler, för allmänheten i Miami. Alla resor med bilen kostar för närvarande 5 dollar, cirka 52 kronor.</description>
+    <enclosure url="https://motorpuls.se/img/og/tesla-cybercab-miami-5-dollar.jpg" length="182369" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/tesla-cybercab-miami-5-dollar.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="182369"/>
+  </item>
+  <item>
+    <title>Teslas fabrik i Shanghai har byggt fem miljoner elbilar sedan 2019</title>
+    <link>https://motorpuls.se/artikel/tesla-shanghai-fem-miljoner-bilar/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/tesla-shanghai-fem-miljoner-bilar/</guid>
+    <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Tesla</category>
+    <description>Teslas fabrik i Shanghai byggde sin femmiljonte bil den 7 december 2026. Den senaste miljonen tog mindre än tolv månader, och under januari till november exporterades fler bilar än Tesla sålde i Kina.</description>
+    <enclosure url="https://motorpuls.se/img/og/tesla-shanghai-fem-miljoner-bilar.jpg" length="111307" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/tesla-shanghai-fem-miljoner-bilar.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="111307"/>
+  </item>
+  <item>
+    <title>Cyberattack stoppade LG:s 15 batterifabriker i upp till 87 timmar</title>
+    <link>https://motorpuls.se/artikel/lg-energy-solution-cyberattack-fabriker/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/lg-energy-solution-cyberattack-fabriker/</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Elbil</category>
+    <description>LG Energy Solution stängde alla 15 batterifabriker efter en cyberattack den 6 december. Den 9 december klockan 22.00 koreansk tid var alla igång igen, 87 timmar efter stoppet. Bolagets egen utredning har hittills inte funnit att något stulits, men utredningen pågår.</description>
+    <enclosure url="https://motorpuls.se/img/og/lg-energy-solution-cyberattack-fabriker.jpg" length="120540" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/lg-energy-solution-cyberattack-fabriker.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="120540"/>
+  </item>
+  <item>
+    <title>Dacia Striker får tre stjärnor i Euro NCAP när elva bilar får fem</title>
+    <link>https://motorpuls.se/artikel/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle/</guid>
+    <pubDate>Wed, 09 Dec 2026 18:00:00 +0100</pubDate>
+    <category>Trafik och säkerhet</category>
+    <description>Euro NCAP gav nya Dacia Striker tre stjärnor den 9 december 2026. Bilen saknar flera system som hjälper föraren att undvika olyckor, medan elva andra nya bilar fick fem stjärnor.</description>
+    <enclosure url="https://motorpuls.se/img/og/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle.jpg" length="150823" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="150823"/>
+  </item>
   <item>
     <title>Din bil ska besiktas senast efter tre år, två år och sedan 14 månader</title>
     <link>https://motorpuls.se/artikel/besiktning-bil-intervall-korforbud/</link>

@@ -6,8 +6,18 @@
   <link>https://motorpuls.se/</link>
   <description>Artiklar i kategorin Trafik och säkerhet på Motorpuls. Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Tue, 24 Nov 2026 07:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 18:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed/trafik-och-sakerhet.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Dacia Striker får tre stjärnor i Euro NCAP när elva bilar får fem</title>
+    <link>https://motorpuls.se/artikel/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle/</guid>
+    <pubDate>Wed, 09 Dec 2026 18:00:00 +0100</pubDate>
+    <category>Trafik och säkerhet</category>
+    <description>Euro NCAP gav nya Dacia Striker tre stjärnor den 9 december 2026. Bilen saknar flera system som hjälper föraren att undvika olyckor, medan elva andra nya bilar fick fem stjärnor.</description>
+    <enclosure url="https://motorpuls.se/img/og/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle.jpg" length="150823" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="150823"/>
+  </item>
   <item>
     <title>Sms om vem som äger en bil kostar 49 öre från 1 januari 2027</title>
     <link>https://motorpuls.se/artikel/sms-vem-ager-fordonet-49-ore-2027/</link>

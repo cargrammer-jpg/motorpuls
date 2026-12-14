@@ -1,106 +1,10 @@
 {
-  "updated": "2026-12-07T12:58+01:00",
+  "updated": "2026-12-14T12:59+01:00",
   "source": "umami",
   "articles": [
     {
-      "slug": "vw-12-euro-per-bil-tesla-cam",
-      "views": 3
-    },
-    {
-      "slug": "porsche-macan-bensin-namn-2028",
-      "views": 2
-    },
-    {
-      "slug": "ferrari-f40-sista-enzo-ferrari",
-      "views": 2
-    },
-    {
-      "slug": "formansvarde-elbil-2027-per-modell",
-      "views": 2
-    },
-    {
-      "slug": "besiktning-bil-intervall-korforbud",
-      "views": 2
-    },
-    {
-      "slug": "f1-v8-2030-overens-fia",
-      "views": 1
-    },
-    {
-      "slug": "fartkameror-119000-boter-21-nya-kameror",
-      "views": 1
-    },
-    {
-      "slug": "hedin-slutar-salja-byd-arsskiftet",
-      "views": 1
-    },
-    {
-      "slug": "horse-w40-v8-lotus-type-135-skovde",
-      "views": 1
-    },
-    {
-      "slug": "hvo100-reduktionsplikten-utredning-2031",
-      "views": 1
-    },
-    {
-      "slug": "italien-minimihastighet-100-vanster-korfalt",
-      "views": 1
-    },
-    {
-      "slug": "jaguar-type-01-rackvidd-type-00",
-      "views": 1
-    },
-    {
-      "slug": "mest-salda-elbilen-inte-tesla",
-      "views": 1
-    },
-    {
-      "slug": "polestar-formula-2030-nya-polestar-2",
-      "views": 1
-    },
-    {
-      "slug": "privatleasing-passerar-kop-52-procent",
-      "views": 1
-    },
-    {
-      "slug": "tesla-assisted-driving-finland-rdw-uppdatering",
-      "views": 1
-    },
-    {
-      "slug": "tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60",
-      "views": 1
-    },
-    {
-      "slug": "tesla-supercharger-sverige-symbioen",
-      "views": 1
-    },
-    {
-      "slug": "vinterdack-bot-dubbdacksforbud-stockholm",
-      "views": 1
-    },
-    {
-      "slug": "volvo-ex90-akutbil-bromsfel-drammen",
-      "views": 1
-    },
-    {
-      "slug": "vw-gamechanger-wolfsburg-skrotas",
-      "views": 1
-    },
-    {
-      "slug": "waymo-forbjuds-motorvagar-kalifornien",
-      "views": 1
-    },
-    {
-      "slug": "adac-nodbroms-barn-reflexer",
-      "views": 1
-    },
-    {
-      "slug": "b-korkort-4-25-ton-b1-korkort-15-aringar",
-      "views": 1
-    },
-    {
-      "slug": "bensinpumpar-for-lite-bransle-sverige",
-      "views": 1
+      "slug": "euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle",
+      "views": 4
     },
     {
       "slug": "bmw-m350-drift-moment-juli-2027",
@@ -111,11 +15,55 @@
       "views": 1
     },
     {
-      "slug": "ecobest-laddforluster-volvo-ex60-tesla-model-y",
+      "slug": "ferrari-f40-sista-enzo-ferrari",
       "views": 1
     },
     {
-      "slug": "elbilspremien-avslag-naturvardsverket",
+      "slug": "formansvarde-elbil-2027-per-modell",
+      "views": 1
+    },
+    {
+      "slug": "hedin-slutar-salja-byd-arsskiftet",
+      "views": 1
+    },
+    {
+      "slug": "koenigsegg-cc850-aterkallelse-parkeringsbroms",
+      "views": 1
+    },
+    {
+      "slug": "laddkostnad-elbil-hemma-supercharger",
+      "views": 1
+    },
+    {
+      "slug": "lg-energy-solution-cyberattack-fabriker",
+      "views": 1
+    },
+    {
+      "slug": "mest-salda-elbilen-inte-tesla",
+      "views": 1
+    },
+    {
+      "slug": "stellantis-aterkallelse-dorrar-last-krock",
+      "views": 1
+    },
+    {
+      "slug": "tesla-assisted-driving-italien-tolfte-eu-landet",
+      "views": 1
+    },
+    {
+      "slug": "volvo-ex90-akutbil-bromsfel-drammen",
+      "views": 1
+    },
+    {
+      "slug": "vw-12-euro-per-bil-tesla-cam",
+      "views": 1
+    },
+    {
+      "slug": "yangwang-u9-xtreme-503-kmh",
+      "views": 1
+    },
+    {
+      "slug": "bensinpumpar-for-lite-bransle-sverige",
       "views": 1
     }
   ]

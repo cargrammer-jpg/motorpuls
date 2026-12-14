@@ -6,8 +6,28 @@
   <link>https://motorpuls.se/</link>
   <description>Artiklar i kategorin Tesla på Motorpuls. Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Sun, 22 Nov 2026 07:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 18:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed/tesla.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Teslas taxi utan ratt kör betalande resenärer i Miami för 5 dollar</title>
+    <link>https://motorpuls.se/artikel/tesla-cybercab-miami-5-dollar/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/tesla-cybercab-miami-5-dollar/</guid>
+    <pubDate>Sat, 12 Dec 2026 18:00:00 +0100</pubDate>
+    <category>Tesla</category>
+    <description>Tesla öppnade den 10 december sin taxitjänst med Cybercab, bilen utan ratt och pedaler, för allmänheten i Miami. Alla resor med bilen kostar för närvarande 5 dollar, cirka 52 kronor.</description>
+    <enclosure url="https://motorpuls.se/img/og/tesla-cybercab-miami-5-dollar.jpg" length="182369" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/tesla-cybercab-miami-5-dollar.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="182369"/>
+  </item>
+  <item>
+    <title>Teslas fabrik i Shanghai har byggt fem miljoner elbilar sedan 2019</title>
+    <link>https://motorpuls.se/artikel/tesla-shanghai-fem-miljoner-bilar/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/tesla-shanghai-fem-miljoner-bilar/</guid>
+    <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Tesla</category>
+    <description>Teslas fabrik i Shanghai byggde sin femmiljonte bil den 7 december 2026. Den senaste miljonen tog mindre än tolv månader, och under januari till november exporterades fler bilar än Tesla sålde i Kina.</description>
+    <enclosure url="https://motorpuls.se/img/og/tesla-shanghai-fem-miljoner-bilar.jpg" length="111307" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/tesla-shanghai-fem-miljoner-bilar.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="111307"/>
+  </item>
   <item>
     <title>Teslas snabbladdare i Sverige lyckas i 92,6 procent av laddningarna</title>
     <link>https://motorpuls.se/artikel/tesla-supercharger-sverige-symbioen/</link>
