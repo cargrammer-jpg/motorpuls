@@ -157,6 +157,12 @@ FAQPage (JSON-LD) i ett eget script. Article och NewsArticle lämnas orörda. Sa
 de nyaste. Mobil: liten bild till vänster och rubrik till höger; från 40rem tre kolumner. Miniatyrerna är 400 px-varianterna i en
 3:2-scen med svart kant (ingen beskärning) och kredit under, som Populärt.
 
+**Senaste nytt.** Under Läs också: de fem nyaste publicerade artiklarna, utom den aktuella. Samma lista som startsidans Senaste
+(kategori, datum, rubrik), en kolumn på mobil och dator, ingen extra JS.
+
+**Arkiv.** Startsidan visar de 36 nyaste artiklarna. Hela det kronologiska arkivet ligger på `/arkiv/`, med brödsmulor
+Start / Arkiv. Längst ner på startsidan finns knappen "Visa alla artiklar".
+
 **Uppdaterad.** `updated:` i front matter ger "Uppdaterad <datum>" i bylinen, `dateModified` och sitemaps `lastmod`. Ett updated före
 date räknas som date, ett i framtiden stoppar bygget. På `/guider/` visas samma "Uppdaterad" på kortet när fältet är satt och tiden har infallit.
 
