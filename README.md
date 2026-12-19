@@ -8,7 +8,8 @@ Sajten är statisk HTML, CSS och JavaScript och publiceras med GitHub Pages frå
 
 Artiklar ligger som markdown med YAML-front matter i `content/articles/`. `build.py` genererar:
 
-- `index.html` (startsidan, nyast först)
+- `index.html` (startsidan, de 36 nyaste artiklarna, nyast först)
+- `arkiv/index.html` (hela arkivet på `/arkiv/`, alla publicerade artiklar)
 - `artikel/<slug>/index.html` (en sida per artikel, URL `/artikel/<slug>/`)
 - `404.html`, `sitemap.xml`, `robots.txt`, `feed.xml` (RSS)
 - `feed/<kategori>.xml` (RSS per kategori, plus `feed/sverige.xml` när någon artikel har `sweden: true`)

@@ -6,8 +6,18 @@
   <link>https://motorpuls.se/</link>
   <description>Artiklar i kategorin Tesla på Motorpuls. Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Sat, 12 Dec 2026 18:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 18:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed/tesla.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Teslas förarstöd ska få användas i Sverige efter ja från 22 EU-länder</title>
+    <link>https://motorpuls.se/artikel/tesla-assisted-driving-eu-ja-sverige/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/tesla-assisted-driving-eu-ja-sverige/</guid>
+    <pubDate>Wed, 16 Dec 2026 18:00:00 +0100</pubDate>
+    <category>Tesla</category>
+    <description>22 EU-länder röstade ja till Teslas förarstöd den 15 december. Transportstyrelsen säger att systemet kommer att få användas på svenska vägar, men bilar som redan rullar får vänta.</description>
+    <enclosure url="https://motorpuls.se/img/og/tesla-assisted-driving-eu-ja-sverige.jpg" length="182745" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/tesla-assisted-driving-eu-ja-sverige.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="182745"/>
+  </item>
   <item>
     <title>Teslas taxi utan ratt kör betalande resenärer i Miami för 5 dollar</title>
     <link>https://motorpuls.se/artikel/tesla-cybercab-miami-5-dollar/</link>

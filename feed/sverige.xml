@@ -6,8 +6,38 @@
   <link>https://motorpuls.se/</link>
   <description>Artiklar i kategorin Sverige på Motorpuls. Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Sat, 28 Nov 2026 07:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed/sverige.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Volvo Cars vill sälja fabrik i Kina och 75 procent av Gent till Geely</title>
+    <link>https://motorpuls.se/artikel/volvo-cars-saljer-fabriker-gent-chengdu-geely/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/volvo-cars-saljer-fabriker-gent-chengdu-geely/</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Elbil</category>
+    <description>Volvo Cars vill sälja hela fabriken i kinesiska Chengdu och 75 procent av fabriken i belgiska Gent till Geelybolag för cirka 6,1 miljarder kronor, om aktieägarna säger ja 2027. Volvo Cars ska fortsätta bygga bilar i båda fabrikerna mot betalning.</description>
+    <enclosure url="https://motorpuls.se/img/og/volvo-cars-saljer-fabriker-gent-chengdu-geely-hel.jpg" length="88806" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/volvo-cars-saljer-fabriker-gent-chengdu-geely-hel.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="88806"/>
+  </item>
+  <item>
+    <title>EU-parlamentet vill att nya bensinbilar ska få säljas även efter 2035</title>
+    <link>https://motorpuls.se/artikel/eu-parlamentet-2035-bensin-diesel/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/eu-parlamentet-2035-bensin-diesel/</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Bränsle</category>
+    <description>Europaparlamentet röstade den 15 december för att sänka kravet på nya bilars utsläpp 2035 från 100 till 95 procent. Då kan bilar med bensin- eller dieselmotor få säljas även efter 2035, om EU-länderna håller med.</description>
+    <enclosure url="https://motorpuls.se/img/og/eu-parlamentet-2035-bensin-diesel.jpg" length="227276" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/eu-parlamentet-2035-bensin-diesel.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="227276"/>
+  </item>
+  <item>
+    <title>Teslas förarstöd ska få användas i Sverige efter ja från 22 EU-länder</title>
+    <link>https://motorpuls.se/artikel/tesla-assisted-driving-eu-ja-sverige/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/tesla-assisted-driving-eu-ja-sverige/</guid>
+    <pubDate>Wed, 16 Dec 2026 18:00:00 +0100</pubDate>
+    <category>Tesla</category>
+    <description>22 EU-länder röstade ja till Teslas förarstöd den 15 december. Transportstyrelsen säger att systemet kommer att få användas på svenska vägar, men bilar som redan rullar får vänta.</description>
+    <enclosure url="https://motorpuls.se/img/og/tesla-assisted-driving-eu-ja-sverige.jpg" length="182745" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/tesla-assisted-driving-eu-ja-sverige.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="182745"/>
+  </item>
   <item>
     <title>Din bil ska besiktas senast efter tre år, två år och sedan 14 månader</title>
     <link>https://motorpuls.se/artikel/besiktning-bil-intervall-korforbud/</link>

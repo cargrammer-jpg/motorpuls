@@ -130,6 +130,10 @@ box-shadow:0 0 0 1px var(--line),0 40px 80px -40px rgb(255 91 31 / .25)}
 .latest a{text-decoration:none;display:grid;gap:.4rem}
 .latest h3{font-size:1.05rem;line-height:1.25;font-weight:620;letter-spacing:-.01em;color:var(--text)}
 .feed-section{padding-block:clamp(3rem,7vw,6rem)}
+.archive-cta{padding-block:0 clamp(3rem,7vw,5rem);display:grid;gap:.75rem;justify-items:start}
+.archive-cta h2{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text)}
+.archive-cta p{font-family:var(--serif);font-size:1.04rem;line-height:1.45;color:var(--text-2);max-width:38rem}
+.archive-cta .more{margin-top:.25rem}
 .section-head{display:flex;flex-direction:column;gap:.25rem;border-top:1px solid var(--line-strong);padding-top:1.1rem}
 @media (min-width:48rem){.section-head{flex-direction:row;align-items:center;justify-content:space-between}}
 .section-head h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.03em;text-transform:none;font-weight:820;font-stretch:115%}
@@ -350,9 +354,9 @@ border-top:0;background:linear-gradient(var(--line-strong),var(--line-strong)) v
 @media (min-width:60rem){.pop__card h3{font-size:1.08rem}}
 .pop__card--noimg a{background:var(--surface);box-shadow:0 0 0 1px var(--line);padding:1rem}
 .pop .item__credit{border-radius:0 0 var(--radius) var(--radius)}
-.lead__title,.latest h3,.item :is(h2,h4),.pop__card h3,.related__card h3{text-decoration:underline;text-decoration-thickness:.06em;text-decoration-color:transparent;
+.lead__title,.latest h3,.item :is(h2,h4),.pop__card h3,.related__card h3,.senaste-nytt h3{text-decoration:underline;text-decoration-thickness:.06em;text-decoration-color:transparent;
 text-underline-offset:.4em;transition:text-decoration-color .25s var(--ease),text-underline-offset .35s var(--ease),color .25s var(--ease)}
-:is(.lead a,.latest a,.item a,.pop__card a,.related__card a):is(:hover,:focus-visible) :is(.lead__title,h2,h3,h4){color:#fff;text-decoration-color:var(--pulse);text-underline-offset:.14em}
+:is(.lead a,.latest a,.item a,.pop__card a,.related__card a,.senaste-nytt a):is(:hover,:focus-visible) :is(.lead__title,h2,h3,h4){color:#fff;text-decoration-color:var(--pulse);text-underline-offset:.14em}
 .lead a,.pop__frame{transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .lead__frame img,.pop__frame img{transition:transform .7s var(--ease)}
 .chip{transition:background-color .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease),transform .15s var(--ease)}
@@ -468,6 +472,12 @@ transition:color .18s var(--ease),text-decoration-color .18s var(--ease)}
 .related__card a:hover .related__frame{transform:translateY(-3px);box-shadow:0 0 0 1px var(--line-strong),0 22px 40px -22px rgb(255 91 31 / .45)}
 .related__card a:hover .related__frame img{transform:scale(1.05)}
 }
+.senaste-nytt{border-top:1px solid var(--line-strong);padding-top:1rem;margin-top:1.5rem}
+.senaste-nytt h2{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:.5rem;color:var(--text)}
+.senaste-nytt ol{list-style:none;margin:1rem 0 0;padding:0;border-top:1px solid var(--line-strong)}
+.senaste-nytt li{border-bottom:1px solid var(--line);padding:1.05rem 0}
+.senaste-nytt a{text-decoration:none;display:grid;gap:.4rem;min-height:2.75rem;align-content:center}
+.senaste-nytt h3{font-size:1.05rem;line-height:1.25;font-weight:620;letter-spacing:-.01em;color:var(--text);text-wrap:balance}
 .listpage{padding-block:clamp(1.5rem,4vw,3.5rem) clamp(3rem,7vw,6rem)}
 .listpage__head{display:grid;gap:1rem;max-width:48rem}
 .listpage__title{font-size:clamp(1.85rem,1rem + 3.2vw,3.15rem);line-height:1.02;font-weight:820;font-stretch:115%;letter-spacing:-.035em;color:#fff}
@@ -520,17 +530,17 @@ transition:color .18s var(--ease),text-decoration-color .18s var(--ease)}
 <link rel="manifest" href="/favicon/site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="Motorpuls" href="/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Motorpuls: Elbil" href="/feed/elbil.xml">
+<link rel="alternate" type="application/rss+xml" title="Motorpuls: Bränsle" href="/feed/bransle.xml">
 <link rel="alternate" type="application/rss+xml" title="Motorpuls: Tesla" href="/feed/tesla.xml">
+<link rel="alternate" type="application/rss+xml" title="Motorpuls: Motorsport" href="/feed/motorsport.xml">
 <link rel="alternate" type="application/rss+xml" title="Motorpuls: Trafik och säkerhet" href="/feed/trafik-och-sakerhet.xml">
 <link rel="alternate" type="application/rss+xml" title="Motorpuls: Guider" href="/feed/guider.xml">
-<link rel="alternate" type="application/rss+xml" title="Motorpuls: Motorsport" href="/feed/motorsport.xml">
 <link rel="alternate" type="application/rss+xml" title="Motorpuls: Sportbil" href="/feed/sportbil.xml">
-<link rel="alternate" type="application/rss+xml" title="Motorpuls: Bränsle" href="/feed/bransle.xml">
 <link rel="alternate" type="application/rss+xml" title="Motorpuls: Sverige" href="/feed/sverige.xml">
 <link rel="preload" href="/fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach.webp" imagesrcset="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-400.webp 400w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-800.webp 800w" imagesizes="calc(100vw - 2.5rem)" media="(max-width: 40rem)" fetchpriority="high">
-<link rel="preload" as="image" href="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach.webp" imagesrcset="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-400.webp 400w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-800.webp 800w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-1200.webp 1200w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach.webp 1536w" imagesizes="(min-width: 60rem) 38rem, calc(100vw - 2.5rem)" media="not all and (max-width: 40rem)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press.webp" imagesrcset="/img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-400.webp 400w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-800.webp 800w" imagesizes="calc(100vw - 2.5rem)" media="(max-width: 40rem)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press.webp" imagesrcset="/img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-400.webp 400w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-800.webp 800w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-1200.webp 1200w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press.webp 1600w" imagesizes="(min-width: 60rem) 38rem, calc(100vw - 2.5rem)" media="not all and (max-width: 40rem)" fetchpriority="high">
 <style>/* Nyhetsbrevsrutan i sidfoten (förhandsvisning, NEWSLETTER_BOX i build.py). Laddas bara när flaggan är på.
    Smälter in: mörk panel var(--surface) med 1px hårlinje var(--line), orange bara som accent (2px topplinje, etikett i
    pulse-text #FF8A5C 6,6:1, orange knapp med mörk text 6,3:1, orange fokusring). Typografi som sidfoten (sans, text-2 #C3CAD1 10:1,
@@ -600,18 +610,18 @@ transition:color .18s var(--ease),text-decoration-color .18s var(--ease)}
     <h1 class="visually-hidden">Motorpuls, senaste bilnyheterna</h1>
     <div class="hero-grid">
     <article class="lead lead--img">
-      <a href="/artikel/byd-hambach-fabrik-frankrike/">
-        <figure class="lead__media"><div class="lead__frame"><picture><source media="(max-width: 40rem)" srcset="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-400.webp 400w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-800.webp 800w" sizes="calc(100vw - 2.5rem)"><img src="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach.webp" srcset="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-400.webp 400w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-800.webp 800w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-1200.webp 1200w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach.webp 1536w" sizes="(min-width: 60rem) 38rem, calc(100vw - 2.5rem)" width="1536" height="2048" alt="Ett glastorn fyllt med Smart-bilar vid fabriken i Hambach i Frankrike" fetchpriority="high"></picture></div><figcaption>Foto: Markus Braun, Wikimedia Commons</figcaption></figure>
+      <a href="/artikel/volvo-cars-saljer-fabriker-gent-chengdu-geely/">
+        <figure class="lead__media"><div class="lead__frame"><picture><source media="(max-width: 40rem)" srcset="/img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-400.webp 400w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-800.webp 800w" sizes="calc(100vw - 2.5rem)"><img src="/img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press.webp" srcset="/img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-400.webp 400w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-800.webp 800w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press-1200.webp 1200w, /img/articles/volvo-cars-saljer-fabriker-gent-chengdu-geely/volvo-xc90-press.webp 1600w" sizes="(min-width: 60rem) 38rem, calc(100vw - 2.5rem)" width="1600" height="1067" alt="En silverfärgad Volvo XC90 kör förbi en tegelbyggnad i fart" fetchpriority="high"></picture></div><figcaption>Foto: Volvo Car Corporation</figcaption></figure>
         <div class="lead__body">
           <div class="lead__kicker"><span class="hero__label"><span class="pulse-dot" aria-hidden="true"></span>Senaste nytt</span>
-          <span class="meta"><span class="tag">Elbil</span><time datetime="2026-12-14T07:00:00+01:00">14 december 2026</time></span></div>
-          <h2 class="lead__title">BYD förhandlar om att köpa en bilfabrik i Frankrike</h2>
-          <p class="lead__dek">BYD förhandlar med Ineos om att köpa bilfabriken i Hambach i Frankrike. Enligt Le Monde kan affären bli klar under första kvartalet 2027 och tillverkningen starta före utgången av 2027.</p>
+          <span class="meta"><span class="tag">Elbil</span><time datetime="2026-12-19T07:00:00+01:00">19 december 2026</time></span></div>
+          <h2 class="lead__title">Volvo Cars vill sälja fabrik i Kina och 75 procent av Gent till Geely</h2>
+          <p class="lead__dek">Volvo Cars vill sälja hela fabriken i kinesiska Chengdu och 75 procent av fabriken i belgiska Gent till Geelybolag för cirka 6,1 miljarder kronor, om aktieägarna säger ja 2027. Volvo Cars ska fortsätta bygga bilar i båda fabrikerna mot betalning.</p>
           <span class="lead__more">Läs artikeln <span aria-hidden="true">→</span></span>
         </div>
       </a>
     </article>
-      <aside class="latest" aria-labelledby="latest-h"><h2 id="latest-h"><span class="pulse-dot" aria-hidden="true"></span>Senaste</h2><ol><li><a href="/artikel/eu-laddhybrider-utslapp-2030/"><span class="meta"><span class="tag">Elbil</span><time datetime="2026-12-13T07:00:00+01:00">13 december 2026</time></span><h3>EU föreslår paus i skärpta utsläppsregler för laddhybrider till 2030</h3></a></li><li><a href="/artikel/tesla-cybercab-miami-5-dollar/"><span class="meta"><span class="tag">Tesla</span><time datetime="2026-12-12T18:00:00+01:00">12 december 2026</time></span><h3>Teslas taxi utan ratt kör betalande resenärer i Miami för 5 dollar</h3></a></li><li><a href="/artikel/tesla-shanghai-fem-miljoner-bilar/"><span class="meta"><span class="tag">Tesla</span><time datetime="2026-12-11T07:00:00+01:00">11 december 2026</time></span><h3>Teslas fabrik i Shanghai har byggt fem miljoner elbilar sedan 2019</h3></a></li><li><a href="/artikel/lg-energy-solution-cyberattack-fabriker/"><span class="meta"><span class="tag">Elbil</span><time datetime="2026-12-10T07:00:00+01:00">10 december 2026</time></span><h3>Cyberattack stoppade LG:s 15 batterifabriker i upp till 87 timmar</h3></a></li><li><a href="/artikel/euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle/"><span class="meta"><span class="tag">Trafik och säkerhet</span><time datetime="2026-12-09T18:00:00+01:00">9 december 2026</time></span><h3>Dacia Striker får tre stjärnor i Euro NCAP när elva bilar får fem</h3></a></li></ol></aside>
+      <aside class="latest" aria-labelledby="latest-h"><h2 id="latest-h"><span class="pulse-dot" aria-hidden="true"></span>Senaste</h2><ol><li><a href="/artikel/eu-parlamentet-2035-bensin-diesel/"><span class="meta"><span class="tag">Bränsle</span><time datetime="2026-12-17T07:00:00+01:00">17 december 2026</time></span><h3>EU-parlamentet vill att nya bensinbilar ska få säljas även efter 2035</h3></a></li><li><a href="/artikel/tesla-assisted-driving-eu-ja-sverige/"><span class="meta"><span class="tag">Tesla</span><time datetime="2026-12-16T18:00:00+01:00">16 december 2026</time></span><h3>Teslas förarstöd ska få användas i Sverige efter ja från 22 EU-länder</h3></a></li><li><a href="/artikel/ferrari-vasseur-avgar-stallchef/"><span class="meta"><span class="tag">Motorsport</span><time datetime="2026-12-15T07:00:00+01:00">15 december 2026</time></span><h3>Ferraris stallchef Fred Vasseur avgår efter fyra år utan VM-titel</h3></a></li><li><a href="/artikel/byd-hambach-fabrik-frankrike/"><span class="meta"><span class="tag">Elbil</span><time datetime="2026-12-14T07:00:00+01:00">14 december 2026</time></span><h3>BYD förhandlar om att köpa en bilfabrik i Frankrike</h3></a></li><li><a href="/artikel/eu-laddhybrider-utslapp-2030/"><span class="meta"><span class="tag">Elbil</span><time datetime="2026-12-13T07:00:00+01:00">13 december 2026</time></span><h3>EU föreslår paus i skärpta utsläppsregler för laddhybrider till 2030</h3></a></li></ol></aside>
     </div>
     <section class="pop" aria-labelledby="pop-h">
       <h2 id="pop-h"><span class="pulse-dot" aria-hidden="true"></span>Populärt just nu</h2>
@@ -659,11 +669,71 @@ transition:color .18s var(--ease),text-decoration-color .18s var(--ease)}
   <section class="feed-section" id="flodet" aria-labelledby="feed-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="feed-h">Alla artiklar</h2>
-        <nav aria-label="Filtrera artiklar"><ul class="chips"><li><button class="chip" type="button" data-filter="alla" aria-pressed="true">Alla</button></li><li><button class="chip" type="button" data-filter="elbil" aria-pressed="false">Elbil</button></li><li><button class="chip" type="button" data-filter="tesla" aria-pressed="false">Tesla</button></li><li><button class="chip" type="button" data-filter="trafik-och-sakerhet" aria-pressed="false">Trafik och säkerhet</button></li><li><button class="chip" type="button" data-filter="guider" aria-pressed="false">Guider</button></li><li><button class="chip" type="button" data-filter="motorsport" aria-pressed="false">Motorsport</button></li><li><button class="chip" type="button" data-filter="sportbil" aria-pressed="false">Sportbil</button></li><li><button class="chip" type="button" data-filter="bransle" aria-pressed="false">Bränsle</button></li></ul></nav>
+        <h2 id="feed-h">Senaste artiklarna</h2>
+        <nav aria-label="Filtrera artiklar"><ul class="chips"><li><button class="chip" type="button" data-filter="alla" aria-pressed="true">Alla</button></li><li><button class="chip" type="button" data-filter="bransle" aria-pressed="false">Bränsle</button></li><li><button class="chip" type="button" data-filter="tesla" aria-pressed="false">Tesla</button></li><li><button class="chip" type="button" data-filter="motorsport" aria-pressed="false">Motorsport</button></li><li><button class="chip" type="button" data-filter="elbil" aria-pressed="false">Elbil</button></li><li><button class="chip" type="button" data-filter="trafik-och-sakerhet" aria-pressed="false">Trafik och säkerhet</button></li><li><button class="chip" type="button" data-filter="guider" aria-pressed="false">Guider</button></li><li><button class="chip" type="button" data-filter="sportbil" aria-pressed="false">Sportbil</button></li></ul></nav>
       </div>
       <p id="filter-status" class="visually-hidden" role="status" aria-live="polite"></p>
       
+      <section class="day" aria-labelledby="d-2026-12-17">
+        <h3 class="day__label" id="d-2026-12-17"><time datetime="2026-12-17">Torsdag 17 december</time></h3>
+        <ol class="feed">
+          <li class="item" data-cat="bransle">
+            <a href="/artikel/eu-parlamentet-2035-bensin-diesel/">
+              <div class="item__text">
+                <span class="meta"><span class="tag">Bränsle</span></span>
+                <h4>EU-parlamentet vill att nya bensinbilar ska få säljas även efter 2035</h4>
+                <p>Europaparlamentet röstade den 15 december för att sänka kravet på nya bilars utsläpp 2035 från 100 till 95 procent. Då kan bilar med bensin- eller dieselmotor få säljas även efter 2035, om EU-länderna håller med.</p>
+              </div>
+              <figure class="item__img"><img src="/img/articles/eu-parlamentet-2035-bensin-diesel/europaparlamentet-strasbourg-plenisal.webp" srcset="/img/articles/eu-parlamentet-2035-bensin-diesel/europaparlamentet-strasbourg-plenisal-400.webp 400w, /img/articles/eu-parlamentet-2035-bensin-diesel/europaparlamentet-strasbourg-plenisal-800.webp 800w, /img/articles/eu-parlamentet-2035-bensin-diesel/europaparlamentet-strasbourg-plenisal-1200.webp 1200w, /img/articles/eu-parlamentet-2035-bensin-diesel/europaparlamentet-strasbourg-plenisal.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="904" alt="Europaparlamentets plenisal i Strasbourg med ledamöter i halvcirkelformade bänkrader" loading="lazy" decoding="async"><figcaption class="item__credit">Foto: David Iliff (Diliff), licens CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/), via Wikimedia Commons</figcaption></figure>
+            </a>
+          </li>
+        </ol>
+      </section>
+      <section class="day" aria-labelledby="d-2026-12-16">
+        <h3 class="day__label" id="d-2026-12-16"><time datetime="2026-12-16">Onsdag 16 december</time></h3>
+        <ol class="feed">
+          <li class="item" data-cat="tesla">
+            <a href="/artikel/tesla-assisted-driving-eu-ja-sverige/">
+              <div class="item__text">
+                <span class="meta"><span class="tag">Tesla</span></span>
+                <h4>Teslas förarstöd ska få användas i Sverige efter ja från 22 EU-länder</h4>
+                <p>22 EU-länder röstade ja till Teslas förarstöd den 15 december. Transportstyrelsen säger att systemet kommer att få användas på svenska vägar, men bilar som redan rullar får vänta.</p>
+              </div>
+              <figure class="item__img"><img src="/img/articles/tesla-assisted-driving-eu-ja-sverige/tesla-model-y-bergsvag.webp" srcset="/img/articles/tesla-assisted-driving-eu-ja-sverige/tesla-model-y-bergsvag-400.webp 400w, /img/articles/tesla-assisted-driving-eu-ja-sverige/tesla-model-y-bergsvag-800.webp 800w, /img/articles/tesla-assisted-driving-eu-ja-sverige/tesla-model-y-bergsvag-1200.webp 1200w, /img/articles/tesla-assisted-driving-eu-ja-sverige/tesla-model-y-bergsvag.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="900" alt="En vit Tesla Model Y kör på en kurvig väg genom ett bergslandskap" loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Courtesy of Tesla, Inc.</figcaption></figure>
+            </a>
+          </li>
+        </ol>
+      </section>
+      <section class="day" aria-labelledby="d-2026-12-15">
+        <h3 class="day__label" id="d-2026-12-15"><time datetime="2026-12-15">Tisdag 15 december</time></h3>
+        <ol class="feed">
+          <li class="item" data-cat="motorsport">
+            <a href="/artikel/ferrari-vasseur-avgar-stallchef/">
+              <div class="item__text">
+                <span class="meta"><span class="tag">Motorsport</span></span>
+                <h4>Ferraris stallchef Fred Vasseur avgår efter fyra år utan VM-titel</h4>
+                <p>Frédéric Vasseur slutar som stallchef för Ferrari i Formel 1 med omedelbar verkan. Ferraris vd Benedetto Vigna tar tillfälligt över ansvaret för stallet, och en ny stallchef ska utses före starten av VM 2027.</p>
+              </div>
+              <figure class="item__img"><img src="/img/articles/ferrari-vasseur-avgar-stallchef/frederic-vasseur-ferrari-2024.webp" srcset="/img/articles/ferrari-vasseur-avgar-stallchef/frederic-vasseur-ferrari-2024-400.webp 400w, /img/articles/ferrari-vasseur-avgar-stallchef/frederic-vasseur-ferrari-2024-800.webp 800w, /img/articles/ferrari-vasseur-avgar-stallchef/frederic-vasseur-ferrari-2024-1200.webp 1200w, /img/articles/ferrari-vasseur-avgar-stallchef/frederic-vasseur-ferrari-2024.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Frédéric Vasseur i Ferraris röda teamskjorta med armarna i kors framför en mörkröd vägg" loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Race Service for Ferrari Spa, CC BY-SA 4.0, via Wikimedia Commons</figcaption></figure>
+            </a>
+          </li>
+        </ol>
+      </section>
+      <section class="day" aria-labelledby="d-2026-12-14">
+        <h3 class="day__label" id="d-2026-12-14"><time datetime="2026-12-14">Måndag 14 december</time></h3>
+        <ol class="feed">
+          <li class="item" data-cat="elbil">
+            <a href="/artikel/byd-hambach-fabrik-frankrike/">
+              <div class="item__text">
+                <span class="meta"><span class="tag">Elbil</span></span>
+                <h4>BYD förhandlar om att köpa en bilfabrik i Frankrike</h4>
+                <p>BYD förhandlar med Ineos om att köpa bilfabriken i Hambach i Frankrike. Enligt Le Monde kan affären bli klar under första kvartalet 2027 och tillverkningen starta före utgången av 2027.</p>
+              </div>
+              <figure class="item__img"><img src="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach.webp" srcset="/img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-400.webp 400w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-800.webp 800w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach-1200.webp 1200w, /img/articles/byd-hambach-fabrik-frankrike/smartville-hambach.webp 1536w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1536" height="2048" alt="Ett glastorn fyllt med Smart-bilar vid fabriken i Hambach i Frankrike" loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Markus Braun, Wikimedia Commons</figcaption></figure>
+            </a>
+          </li>
+        </ol>
+      </section>
       <section class="day" aria-labelledby="d-2026-12-13">
         <h3 class="day__label" id="d-2026-12-13"><time datetime="2026-12-13">Söndag 13 december</time></h3>
         <ol class="feed">
@@ -1052,564 +1122,14 @@ transition:color .18s var(--ease),text-decoration-color .18s var(--ease)}
               <figure class="item__img"><img src="/img/articles/sista-koenigsegg-jesko-125-medvedev/jesko-gims-2019.webp" srcset="/img/articles/sista-koenigsegg-jesko-125-medvedev/jesko-gims-2019-400.webp 400w, /img/articles/sista-koenigsegg-jesko-125-medvedev/jesko-gims-2019-800.webp 800w, /img/articles/sista-koenigsegg-jesko-125-medvedev/jesko-gims-2019-1200.webp 1200w, /img/articles/sista-koenigsegg-jesko-125-medvedev/jesko-gims-2019.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Koenigsegg Jesko visas på bilsalongen i Genève 2019" loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Matti Blume, Wikimedia Commons</figcaption></figure>
             </a>
           </li>
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/bmw-m3-e30-homologering-dtm/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>BMW byggde 17 970 E30 M3, reglerna krävde bara 5 000</h4>
-                <p>Bilen homologerades för Grupp A och vann bland annat DTM 1987 och 1989. En Sport Evolution såldes 2026 för cirka 5,3 miljoner kronor.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/bmw-m3-e30-homologering-dtm/bmw-m3-e30-evo-ii.webp" srcset="/img/articles/bmw-m3-e30-homologering-dtm/bmw-m3-e30-evo-ii-400.webp 400w, /img/articles/bmw-m3-e30-homologering-dtm/bmw-m3-e30-evo-ii-800.webp 800w, /img/articles/bmw-m3-e30-homologering-dtm/bmw-m3-e30-evo-ii-1200.webp 1200w, /img/articles/bmw-m3-e30-homologering-dtm/bmw-m3-e30-evo-ii.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="913" alt="Svart BMW M3 Evolution II av E30 modell snett framifrån på gräs vid Bicester Scramble 2024." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: MrWalkr, Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-13">
-        <h3 class="day__label" id="d-2026-11-13"><time datetime="2026-11-13">Fredag 13 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/ferrari-f40-sista-enzo-ferrari/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>En Ferrari F40 från Sverige såldes för cirka 51 miljoner kronor</h4>
-                <p>Bilen stannade i Sverige i två decennier och såldes 2026 för 5,23 miljoner dollar. Den var den sista bilen Enzo Ferrari själv presenterade, och 1 311 byggdes.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/ferrari-f40-sista-enzo-ferrari/ferrari-f40-pa-vag.webp" srcset="/img/articles/ferrari-f40-sista-enzo-ferrari/ferrari-f40-pa-vag-400.webp 400w, /img/articles/ferrari-f40-sista-enzo-ferrari/ferrari-f40-pa-vag-800.webp 800w, /img/articles/ferrari-f40-sista-enzo-ferrari/ferrari-f40-pa-vag-1200.webp 1200w, /img/articles/ferrari-f40-sista-enzo-ferrari/ferrari-f40-pa-vag.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="922" alt="Röd Ferrari F40 i fart på en landsväg, snett framifrån med den stora bakvingen synlig." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Will ainsworth, Wikimedia Commons (retuscherad av Bob Castle: vägskylt borttagen, himlen något beskuren)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/bensinpumpar-for-lite-bransle-sverige/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Brittisk granskning: pumpar gav för lite bränsle 98 gånger</h4>
-                <p>The Telegraph hittade 98 fall där pumpen gav mer än 0,5 procent för lite. I Sverige har Swedac tillsynen, och pumpen ska kontrolleras av ett ackrediterat organ.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/bensinpumpar-for-lite-bransle-sverige/bensinpump.webp" srcset="/img/articles/bensinpumpar-for-lite-bransle-sverige/bensinpump-400.webp 400w, /img/articles/bensinpumpar-for-lite-bransle-sverige/bensinpump-800.webp 800w, /img/articles/bensinpumpar-for-lite-bransle-sverige/bensinpump-1200.webp 1200w, /img/articles/bensinpumpar-for-lite-bransle-sverige/bensinpump.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="900" alt="Bränslepumpar på en bensinstation" loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Ka23 13, Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/goteborg-cykeloverfarter-vajningsplikt/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Göteborg gör om cykelpassager: bilister ska väja för cyklister</h4>
-                <p>Göteborgs stad ska göra om runt 1 000 cykelpassager till cykelöverfarter. Där är det du som kör bil som ska släppa fram cyklisten, annars kan boten bli 3 000 kronor.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/goteborg-cykeloverfarter-vajningsplikt/cykeloverfart-skyltning-malmo.webp" srcset="/img/articles/goteborg-cykeloverfarter-vajningsplikt/cykeloverfart-skyltning-malmo-400.webp 400w, /img/articles/goteborg-cykeloverfarter-vajningsplikt/cykeloverfart-skyltning-malmo-800.webp 800w, /img/articles/goteborg-cykeloverfarter-vajningsplikt/cykeloverfart-skyltning-malmo-1200.webp 1200w, /img/articles/goteborg-cykeloverfarter-vajningsplikt/cykeloverfart-skyltning-malmo.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="2133" alt="Vägmärke för cykelöverfart ovanför ett vägmärke för övergångsställe på en stolpe vid en gata i Malmö." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Episcophagus / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/italien-minimihastighet-100-vanster-korfalt/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Italien föreslår minst 100 km/h i vänsterfilen från 2028</h4>
-                <p>Regeln gäller motorvägar med tre eller fler körfält, och det är fortfarande ett förslag. Boten uppges till 40 euro, en annan källa anger upp till 160 euro.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/italien-minimihastighet-100-vanster-korfalt/a1-commons.webp" srcset="/img/articles/italien-minimihastighet-100-vanster-korfalt/a1-commons-400.webp 400w, /img/articles/italien-minimihastighet-100-vanster-korfalt/a1-commons-800.webp 800w, /img/articles/italien-minimihastighet-100-vanster-korfalt/a1-commons-1200.webp 1200w, /img/articles/italien-minimihastighet-100-vanster-korfalt/a1-commons.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Vy genom vindrutan på en bil på motorvägen A1 i Italien, med tre körfält och en bro över vägen." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Prochaine / Wikimedia Commons (CC BY 3.0)</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-12">
-        <h3 class="day__label" id="d-2026-11-12"><time datetime="2026-11-12">Torsdag 12 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/vw-gamechanger-wolfsburg-skrotas/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Volkswagen bygger inte den planerade gjutanläggningen i Wolfsburg</h4>
-                <p>Koncernen säger att projektet Gamechanger inte genomförs som det var tänkt. Bilarna på den nya elbilsplattformen ska ändå komma, och facket kallar beslutet ett avtalsbrott.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/vw-gamechanger-wolfsburg-skrotas/wolfsburg-vw-werk.webp" srcset="/img/articles/vw-gamechanger-wolfsburg-skrotas/wolfsburg-vw-werk-400.webp 400w, /img/articles/vw-gamechanger-wolfsburg-skrotas/wolfsburg-vw-werk-800.webp 800w, /img/articles/vw-gamechanger-wolfsburg-skrotas/wolfsburg-vw-werk-1200.webp 1200w, /img/articles/vw-gamechanger-wolfsburg-skrotas/wolfsburg-vw-werk.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1200" alt="Volkswagens fabrik i Wolfsburg med de karaktäristiska skorstenarna" loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Gerd Eichmann, Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="bransle">
-            <a href="/artikel/bensin-diesel-3-kronor-dyrare-1-december/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Bränsle</span></span>
-                <h4>Bensinpris och dieselpris 1 december väntas bli 3 kronor dyrare</h4>
-                <p>Bensinpris och dieselpris 1 december: skatten stiger 2,40 kronor litern. Med moms väntas det bli cirka 3 kronor litern, runt 150 kronor mer för 50 liter.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/bensin-diesel-3-kronor-dyrare-1-december/circle-k-stockholm-commons.webp" srcset="/img/articles/bensin-diesel-3-kronor-dyrare-1-december/circle-k-stockholm-commons-400.webp 400w, /img/articles/bensin-diesel-3-kronor-dyrare-1-december/circle-k-stockholm-commons-800.webp 800w, /img/articles/bensin-diesel-3-kronor-dyrare-1-december/circle-k-stockholm-commons-1200.webp 1200w, /img/articles/bensin-diesel-3-kronor-dyrare-1-december/circle-k-stockholm-commons.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Circle K-station på Birger Jarlsgatan i Stockholm en snöig vintermorgon." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: I99pema / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/road-works-warning-vagarbete-varning-bilen/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Vägarbete går snart ut automatiskt till bilens GPS</h4>
-                <p>Omkring 6 000 till 8 000 fordon i Sverige och Norge delar sin position. Varningen når bland annat cirka 80 000 Škoda-bilar i månaden, plus Waze och Apple Maps, inte alla märken.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/road-works-warning-vagarbete-varning-bilen/svevia-rww-vagarbetsfordon.webp" srcset="/img/articles/road-works-warning-vagarbete-varning-bilen/svevia-rww-vagarbetsfordon-400.webp 400w, /img/articles/road-works-warning-vagarbete-varning-bilen/svevia-rww-vagarbetsfordon-800.webp 800w, /img/articles/road-works-warning-vagarbete-varning-bilen/svevia-rww-vagarbetsfordon-1200.webp 1200w, /img/articles/road-works-warning-vagarbete-varning-bilen/svevia-rww-vagarbetsfordon.webp 1280w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1280" height="720" alt="Vy genom en bilruta mot ett vägarbetsfordon med påkörningsskydd, pilskylt och skylt för 30 km/h på en snöig landsväg." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Svevia</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/koenigsegg-cc850-aterkallelse-parkeringsbroms/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>Koenigsegg återkallar alla sju CC850 i USA för parkeringsbromsen</h4>
-                <p>En bil rullade iväg med backen i och bromsen aktiverad. Felet sitter i mjukvaran och åtgärdas med en gratis uppdatering.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/koenigsegg-cc850-aterkallelse-parkeringsbroms/koenigsegg-cc850-press-1.webp" srcset="/img/articles/koenigsegg-cc850-aterkallelse-parkeringsbroms/koenigsegg-cc850-press-1-400.webp 400w, /img/articles/koenigsegg-cc850-aterkallelse-parkeringsbroms/koenigsegg-cc850-press-1-800.webp 800w, /img/articles/koenigsegg-cc850-aterkallelse-parkeringsbroms/koenigsegg-cc850-press-1-1200.webp 1200w, /img/articles/koenigsegg-cc850-aterkallelse-parkeringsbroms/koenigsegg-cc850-press-1.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="895" alt="Silverfärgad Koenigsegg CC850 snett framifrån i en ljus studio." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Koenigsegg Automotive AB</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-11">
-        <h3 class="day__label" id="d-2026-11-11"><time datetime="2026-11-11">Onsdag 11 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/vinterdack-vad-galler/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Lagen kräver vinterdäck från 1 december till 31 mars vid vinterväglag</h4>
-                <p>Vintern 2026/2027 gäller vinterdäck 1 december till 31 mars när det är vinterväglag, dubbdäck 1 oktober till 15 april. Här är datumen, mönsterdjupet, böterna och gatorna där dubbar är förbjudna.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/vinterdack-vad-galler/alptopp-snoflinga-markning.webp" srcset="/img/articles/vinterdack-vad-galler/alptopp-snoflinga-markning-400.webp 400w, /img/articles/vinterdack-vad-galler/alptopp-snoflinga-markning-800.webp 800w, /img/articles/vinterdack-vad-galler/alptopp-snoflinga-markning-1200.webp 1200w, /img/articles/vinterdack-vad-galler/alptopp-snoflinga-markning.webp 1400w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1400" height="850" alt="Närbild på ett vinterdäck där symbolen alptopp och snöflinga syns i sidoväggen, ett berg med tre toppar och en snöflinga." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Arizonaman1 / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/vinterdack-bot-dubbdacksforbud-stockholm/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Vinterdäck krävs från 1 december: fel däck kostar 2 000 kronor</h4>
-                <p>Sommardäck på vinterväglag kostar 2 000 kronor, för litet mönsterdjup 1 200 kronor. Från 1 oktober 2027 förbjuder Stockholm dubbdäck på Sveavägen, Birger Jarlsgatan, Vasagatan och Torsgatan.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/vinterdack-bot-dubbdacksforbud-stockholm/dubbdacksforbud-hornsgatan.webp" srcset="/img/articles/vinterdack-bot-dubbdacksforbud-stockholm/dubbdacksforbud-hornsgatan-400.webp 400w, /img/articles/vinterdack-bot-dubbdacksforbud-stockholm/dubbdacksforbud-hornsgatan-800.webp 800w, /img/articles/vinterdack-bot-dubbdacksforbud-stockholm/dubbdacksforbud-hornsgatan-1200.webp 1200w, /img/articles/vinterdack-bot-dubbdacksforbud-stockholm/dubbdacksforbud-hornsgatan.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1200" alt="En vit skylt med texten Dubbdäcksförbud på Hornsgatan och en överkryssad symbol för dubbdäck, i ett snöigt Stockholm." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Ypsilonatshared (Wikivoyage) / Wikimedia Commons (public domain)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/korkortsavgift-hojs-2027/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Transportstyrelsen föreslår 450 kronor för körkort från 2027</h4>
-                <p>Avgiften för att utfärda eller förnya körkort är 375 kronor. Registeravgiften per fordon föreslås gå från 74 till 80 kronor från 1 januari 2027.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/korkortsavgift-hojs-2027/svensk-motorvag-e6-e20.webp" srcset="/img/articles/korkortsavgift-hojs-2027/svensk-motorvag-e6-e20-400.webp 400w, /img/articles/korkortsavgift-hojs-2027/svensk-motorvag-e6-e20-800.webp 800w, /img/articles/korkortsavgift-hojs-2027/svensk-motorvag-e6-e20-1200.webp 1200w, /img/articles/korkortsavgift-hojs-2027/svensk-motorvag-e6-e20.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Motorvägen E6/E20 med bilar och lastbilar och en vägvisare mot Båstad och Våxtorp." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: aerev / Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/horse-w40-v8-lotus-type-135-skovde/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>Horse, med Volvos gamla motorfabrik, visar V8 med 680 hk för Lotus</h4>
-                <p>Motorn heter HORSE W40, väger 200 kilo och är en fyraliters V8. Den debuterar i Lotus Type 135, som ska ha över 1 000 hk totalt.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/horse-w40-v8-lotus-type-135-skovde/horse-w40-v8-press.webp" srcset="/img/articles/horse-w40-v8-lotus-type-135-skovde/horse-w40-v8-press-400.webp 400w, /img/articles/horse-w40-v8-lotus-type-135-skovde/horse-w40-v8-press-800.webp 800w, /img/articles/horse-w40-v8-lotus-type-135-skovde/horse-w40-v8-press-1200.webp 1200w, /img/articles/horse-w40-v8-lotus-type-135-skovde/horse-w40-v8-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1600" alt="Horse Powertrains nya V8-motor W40 med två turboaggregat ovanpå, mot svart bakgrund." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Horse Powertrain (pressbild)</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-10">
-        <h3 class="day__label" id="d-2026-11-10"><time datetime="2026-11-10">Tisdag 10 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/polestar-formula-2030-nya-polestar-2/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Polestar visar koncept till nya Polestar 2 utan ljusramp</h4>
-                <p>Konceptet Formula 2030 visades officiellt den 10 november. Dubbla strålkastare och baklyktorna Single Blade ska enligt Polestar till nästa Polestar 2, planerad till 2027.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/polestar-formula-2030-nya-polestar-2/polestar-2-2023.webp" srcset="/img/articles/polestar-formula-2030-nya-polestar-2/polestar-2-2023-400.webp 400w, /img/articles/polestar-formula-2030-nya-polestar-2/polestar-2-2023-800.webp 800w, /img/articles/polestar-formula-2030-nya-polestar-2/polestar-2-2023-1200.webp 1200w, /img/articles/polestar-formula-2030-nya-polestar-2/polestar-2-2023.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="940" alt="Vit Polestar 2 från 2023, snett framifrån på parkering. Det är dagens modell som nu ska ersättas." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Calreyn88 / Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/e4-forbifart-stockholm-oppnar-6-december/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Förbifart Stockholm öppnar 6 december: 3,5 av 21 kilometer</h4>
-                <p>Förbifart Stockholm öppnar 6 december mellan Häggvik och Hjulsta, cirka 3,5 kilometer, varav 1,8 i tunnel. Hela vägen på 21 kilometer öppnar 2030.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/e4-forbifart-stockholm-oppnar-6-december/forbifart-akalla-2022.webp" srcset="/img/articles/e4-forbifart-stockholm-oppnar-6-december/forbifart-akalla-2022-400.webp 400w, /img/articles/e4-forbifart-stockholm-oppnar-6-december/forbifart-akalla-2022-800.webp 800w, /img/articles/e4-forbifart-stockholm-oppnar-6-december/forbifart-akalla-2022-1200.webp 1200w, /img/articles/e4-forbifart-stockholm-oppnar-6-december/forbifart-akalla-2022.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1147" alt="Förbifart Stockholms nybyggda trafikplats Akalla med ramper, broar och kraftledningsstolpar i mars 2022." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Johannes Scherman / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/chery-tiggo-2-noll-stjarnor-latin-ncap/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Kinesiska Chery Tiggo 2 får noll stjärnor i Latin NCAP:s krocktest</h4>
-                <p>Testet gäller Latinamerika, inte Sverige. Bilen fick noll procent i både vuxen- och barnskydd, och i frontalkrocken upptäcktes en brandrisk.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/chery-tiggo-2-noll-stjarnor-latin-ncap/chery-tiggo-2-pro-max-2025.webp" srcset="/img/articles/chery-tiggo-2-noll-stjarnor-latin-ncap/chery-tiggo-2-pro-max-2025-400.webp 400w, /img/articles/chery-tiggo-2-noll-stjarnor-latin-ncap/chery-tiggo-2-pro-max-2025-800.webp 800w, /img/articles/chery-tiggo-2-noll-stjarnor-latin-ncap/chery-tiggo-2-pro-max-2025-1200.webp 1200w, /img/articles/chery-tiggo-2-noll-stjarnor-latin-ncap/chery-tiggo-2-pro-max-2025.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="901" alt="Vit Chery Tiggo 2 Pro Max av 2025 års modell parkerad på en gata i Chile." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: RL GNZLZ / Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-09">
-        <h3 class="day__label" id="d-2026-11-09"><time datetime="2026-11-09">Måndag 9 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/byd-ti7-land-rover-defender-razzia/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Jaguar Land Rover säkrade dokument hos BYD om suven Ti7</h4>
-                <p>Bolaget misstänker att BYD tagit isär en Defender. Domstolen i Haag skulle ge besked den 11 november om målet kan gå vidare.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/byd-ti7-land-rover-defender-razzia/fangchengbao-ti7-1.webp" srcset="/img/articles/byd-ti7-land-rover-defender-razzia/fangchengbao-ti7-1-400.webp 400w, /img/articles/byd-ti7-land-rover-defender-razzia/fangchengbao-ti7-1-800.webp 800w, /img/articles/byd-ti7-land-rover-defender-razzia/fangchengbao-ti7-1-1200.webp 1200w, /img/articles/byd-ti7-land-rover-defender-razzia/fangchengbao-ti7-1.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1200" alt="Fangchengbao Ti7, den kinesiska versionen av BYD Ti7, en kantig suv sedd snett framifrån." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: JustAnotherCarDesigner / Wikimedia Commons (CC0 1.0).</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/fartkameror-119000-boter-21-nya-kameror/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Trafikverket sätter upp 21 nya fartkameror på fyra vägar</h4>
-                <p>Under 2025 ledde kamerorna till cirka 119 000 förelägganden om böter. Boten börjar på 1 500 kronor och är 4 000 kronor vid grov fortkörning.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/fartkameror-119000-boter-21-nya-kameror/fartkamera-ekerovagen.webp" srcset="/img/articles/fartkameror-119000-boter-21-nya-kameror/fartkamera-ekerovagen-400.webp 400w, /img/articles/fartkameror-119000-boter-21-nya-kameror/fartkamera-ekerovagen-800.webp 800w, /img/articles/fartkameror-119000-boter-21-nya-kameror/fartkamera-ekerovagen-1200.webp 1200w, /img/articles/fartkameror-119000-boter-21-nya-kameror/fartkamera-ekerovagen.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1150" alt="Två svenska trafiksäkerhetskameror i blått och silver på stolpar vid Ekerövägen, med snöiga träd i bakgrunden." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Holger Ellgaard / Wikimedia Commons (CC BY-SA 3.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/eu-dorrhandtag-mekanisk-oppnare-ex60-tesla/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>EU-utskott vill kräva mekanisk dörröppning i nödsituation</h4>
-                <p>Tre utskott röstade ja den 4 november, men det är inte en färdig lag. Förslaget kan beröra Volvo EX60, som öppnas elektriskt från utsidan.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/eu-dorrhandtag-mekanisk-oppnare-ex60-tesla/polestar-4-handtag-cc0.webp" srcset="/img/articles/eu-dorrhandtag-mekanisk-oppnare-ex60-tesla/polestar-4-handtag-cc0-400.webp 400w, /img/articles/eu-dorrhandtag-mekanisk-oppnare-ex60-tesla/polestar-4-handtag-cc0-800.webp 800w, /img/articles/eu-dorrhandtag-mekanisk-oppnare-ex60-tesla/polestar-4-handtag-cc0-1200.webp 1200w, /img/articles/eu-dorrhandtag-mekanisk-oppnare-ex60-tesla/polestar-4-handtag-cc0.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1200" alt="Grå Polestar 4 sedd snett bakifrån med synliga dörrhandtag på vänstersidan." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: JustAnotherCarDesigner / Wikimedia Commons (CC0 1.0).</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/polestar-ombildas-nederlanderna-goteborg/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Polestar flyttar ett bolag till Nederländerna, huvudkontoret blir kvar</h4>
-                <p>Polestar vill flytta bolaget Polestar Performance från Sverige till Nederländerna. Huvudkontoret och de anställda i Göteborg ska inte påverkas, enligt Polestar.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/polestar-ombildas-nederlanderna-goteborg/polestar-4.webp" srcset="/img/articles/polestar-ombildas-nederlanderna-goteborg/polestar-4-400.webp 400w, /img/articles/polestar-ombildas-nederlanderna-goteborg/polestar-4-800.webp 800w, /img/articles/polestar-ombildas-nederlanderna-goteborg/polestar-4-1200.webp 1200w, /img/articles/polestar-ombildas-nederlanderna-goteborg/polestar-4.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1200" alt="Polestar 4, mörk elsuve i närbild framifrån." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: JustAnotherCarDesigner / Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-08">
-        <h3 class="day__label" id="d-2026-11-08"><time datetime="2026-11-08">Söndag 8 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="tesla">
-            <a href="/artikel/tesla-model-3-y-sist-goca-besiktning/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Tesla</span></span>
-                <h4>Tesla Model 3 och Y hade flest brister i Flanderns besiktning</h4>
-                <p>I Flandern hade 21 procent av fyra till fem år gamla Tesla Model 3 och Y brister. Volvo XC60 låg på 4,3 procent.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/tesla-model-3-y-sist-goca-besiktning/tesla-model-y-stuttgart-2022-ccbysa4.webp" srcset="/img/articles/tesla-model-3-y-sist-goca-besiktning/tesla-model-y-stuttgart-2022-ccbysa4-400.webp 400w, /img/articles/tesla-model-3-y-sist-goca-besiktning/tesla-model-y-stuttgart-2022-ccbysa4-800.webp 800w, /img/articles/tesla-model-3-y-sist-goca-besiktning/tesla-model-y-stuttgart-2022-ccbysa4-1200.webp 1200w, /img/articles/tesla-model-3-y-sist-goca-besiktning/tesla-model-y-stuttgart-2022-ccbysa4.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="866" alt="Vit Tesla Model Y av den äldre generationen, parkerad snett framifrån i Stuttgart-Vaihingen." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Alexander Migl / Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="tesla">
-            <a href="/artikel/tesla-cybertruck-avvecklas-cybercab/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Tesla</span></span>
-                <h4>Musk: Tesla avvecklar Cybertruck i Texas kring mitten av 2027</h4>
-                <p>Tesla lämnar Cybertruck-linan i Austin till Cybercab kring mitten av 2027. Musk har inte sagt om pickupen flyttas eller försvinner.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/tesla-cybertruck-avvecklas-cybercab/cybercab-san-francisco-ccby4.webp" srcset="/img/articles/tesla-cybertruck-avvecklas-cybercab/cybercab-san-francisco-ccby4-400.webp 400w, /img/articles/tesla-cybertruck-avvecklas-cybercab/cybercab-san-francisco-ccby4-800.webp 800w, /img/articles/tesla-cybertruck-avvecklas-cybercab/cybercab-san-francisco-ccby4-1200.webp 1200w, /img/articles/tesla-cybertruck-avvecklas-cybercab/cybercab-san-francisco-ccby4.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Guldfärgad Tesla Cybercab sedd från sidan på en gata i San Francisco." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: 9yz / Wikimedia Commons (CC BY 4.0).</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/volvo-ex90-akutbil-bromsfel-drammen/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Bromsarna slutade svara i en Volvo EX90 i norska Drammen</h4>
-                <p>Föraren säger att pedalen var i golvet i cirka 40 km/h utan att något hände. Volvo hittade ett fel i styrenheten och kallar det ett enskilt fall.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/volvo-ex90-akutbil-bromsfel-drammen/volvo-ex90-press.webp" srcset="/img/articles/volvo-ex90-akutbil-bromsfel-drammen/volvo-ex90-press-400.webp 400w, /img/articles/volvo-ex90-akutbil-bromsfel-drammen/volvo-ex90-press-800.webp 800w, /img/articles/volvo-ex90-akutbil-bromsfel-drammen/volvo-ex90-press-1200.webp 1200w, /img/articles/volvo-ex90-akutbil-bromsfel-drammen/volvo-ex90-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1200" alt="Silverfärgad Volvo EX90 från sidan, parkerad vid en laddstolpe framför en ljus vägg." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Volvo Cars</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/volkswagen-q3-forlust-porsche-nedskrivning/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Volkswagen gick back 64 miljarder kronor i tredje kvartalet</h4>
-                <p>Resultatet efter skatt var minus 5,82 miljarder euro. Den största posten är en nedskrivning av Porsche på 6,4 miljarder euro, som inte påverkar kassan.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/volkswagen-q3-forlust-porsche-nedskrivning/vw-id-tiguan-press.webp" srcset="/img/articles/volkswagen-q3-forlust-porsche-nedskrivning/vw-id-tiguan-press-400.webp 400w, /img/articles/volkswagen-q3-forlust-porsche-nedskrivning/vw-id-tiguan-press-800.webp 800w, /img/articles/volkswagen-q3-forlust-porsche-nedskrivning/vw-id-tiguan-press-1200.webp 1200w, /img/articles/volkswagen-q3-forlust-porsche-nedskrivning/vw-id-tiguan-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Guldfärgad Volkswagen ID. Tiguan från sidan i en studio." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Volkswagen AG</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-07">
-        <h3 class="day__label" id="d-2026-11-07"><time datetime="2026-11-07">Lördag 7 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/yangwang-u9-xtreme-503-kmh/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>BYD:s Yangwang U9 körde 503 km/h, FIA har erkänt farten</h4>
-                <p>Farten 503,17 km/h sattes den 1 november på en avstängd motorväg i Abu Dhabi. Guinness noterar rekordet i en riktning, inte åt båda håll.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/yangwang-u9-xtreme-503-kmh/yangwang-u9-shenzhen-cc0.webp" srcset="/img/articles/yangwang-u9-xtreme-503-kmh/yangwang-u9-shenzhen-cc0-400.webp 400w, /img/articles/yangwang-u9-xtreme-503-kmh/yangwang-u9-shenzhen-cc0-800.webp 800w, /img/articles/yangwang-u9-xtreme-503-kmh/yangwang-u9-shenzhen-cc0-1200.webp 1200w, /img/articles/yangwang-u9-xtreme-503-kmh/yangwang-u9-shenzhen-cc0.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="901" alt="Yangwang U9, standardmodellen, utställd på bilmässan i Shenzhen 2025." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: LKS1990 / Wikimedia Commons (CC0). Bilden visar standardmodellen U9.</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/adac-nodbroms-barn-reflexer/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>ADAC-test: bara en av sex bilar såg barnet med reflexer</h4>
-                <p>Tyska ADAC testade sex bilar i mörker, bland dem Tesla Model Y. Bara Mercedes CLA upptäckte barnet med reflexkläder.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/adac-nodbroms-barn-reflexer/mercedes-cla-250-heddesheim.webp" srcset="/img/articles/adac-nodbroms-barn-reflexer/mercedes-cla-250-heddesheim-400.webp 400w, /img/articles/adac-nodbroms-barn-reflexer/mercedes-cla-250-heddesheim-800.webp 800w, /img/articles/adac-nodbroms-barn-reflexer/mercedes-cla-250-heddesheim-1200.webp 1200w, /img/articles/adac-nodbroms-barn-reflexer/mercedes-cla-250-heddesheim.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1200" alt="Svart Mercedes-Benz CLA 250+ sedd bakifrån på en landsväg." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Matti Blume, Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-06">
-        <h3 class="day__label" id="d-2026-11-06"><time datetime="2026-11-06">Fredag 6 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/mclaren-f1-mittensits-le-mans/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>McLaren F1 vann Le Mans 1995, 100 av 106 bilar finns kvar</h4>
-                <p>Bilen var byggd som gatbil och vann på första försöket. Enligt car.info är ingen McLaren F1 registrerad i Sverige.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/mclaren-f1-mittensits-le-mans/mclaren-f1-chassis-063.webp" srcset="/img/articles/mclaren-f1-mittensits-le-mans/mclaren-f1-chassis-063-400.webp 400w, /img/articles/mclaren-f1-mittensits-le-mans/mclaren-f1-chassis-063-800.webp 800w, /img/articles/mclaren-f1-mittensits-le-mans/mclaren-f1-chassis-063-1200.webp 1200w, /img/articles/mclaren-f1-mittensits-le-mans/mclaren-f1-chassis-063.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="870" alt="Silverfärgad McLaren F1, chassi 063, snett framifrån på gräs vid en concours i Hampton Court 2019." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Chelsea Jay, Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="motorsport">
-            <a href="/artikel/f1-v8-turbohybrid-forslag-2030/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Motorsport</span></span>
-                <h4>FIA föreslår V8 med turbo och elmotor i Formel 1 från 2030</h4>
-                <p>Det kan också bli 2031, och någon ren motor utan turbo blir det inte. Total effekt anges till omkring 900 hk.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/f1-v8-turbohybrid-forslag-2030/ferrari-056-v8-f2007.webp" srcset="/img/articles/f1-v8-turbohybrid-forslag-2030/ferrari-056-v8-f2007-400.webp 400w, /img/articles/f1-v8-turbohybrid-forslag-2030/ferrari-056-v8-f2007-800.webp 800w, /img/articles/f1-v8-turbohybrid-forslag-2030/ferrari-056-v8-f2007-1200.webp 1200w, /img/articles/f1-v8-turbohybrid-forslag-2030/ferrari-056-v8-f2007.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1066" alt="F1-motorn Ferrari Tipo 056 från Ferrari F2007, utställd på Museo Ferrari." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Morio, Wikimedia Commons</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-05">
-        <h3 class="day__label" id="d-2026-11-05"><time datetime="2026-11-05">Torsdag 5 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="motorsport">
-            <a href="/artikel/toyota-celica-rally-vm-oliver-solberg-2027/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Motorsport</span></span>
-                <h4>Oliver Solberg kör nya Toyota Celica i rally-VM 2027</h4>
-                <p>Han delar Celica-stallet med världsmästaren Elfyn Evans. Solberg missade VM-guldet med fem poäng på säsongens sista sträcka.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/toyota-celica-rally-vm-oliver-solberg-2027/celica-st165-sanremo-1990-commons.webp" srcset="/img/articles/toyota-celica-rally-vm-oliver-solberg-2027/celica-st165-sanremo-1990-commons-400.webp 400w, /img/articles/toyota-celica-rally-vm-oliver-solberg-2027/celica-st165-sanremo-1990-commons-800.webp 800w, /img/articles/toyota-celica-rally-vm-oliver-solberg-2027/celica-st165-sanremo-1990-commons-1200.webp 1200w, /img/articles/toyota-celica-rally-vm-oliver-solberg-2027/celica-st165-sanremo-1990-commons.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1068" alt="En röd och vit Toyota Celica GT-Four ST165 sladdar i dammet på en grusväg under Sanremorallyt 1990." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Carlomarzetti / Wikimedia Commons (CC BY 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="bransle">
-            <a href="/artikel/bensinpris-sanks-1589/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Bränsle</span></span>
-                <h4>Circle K sänkte bensin 95 till 15,89 kronor den 5 november</h4>
-                <p>Diesel sänktes samma dag till 21,69 kronor litern. Den tillfälliga skattesänkningen gäller till 30 november, sedan kan litern bli runt 3 kronor dyrare.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/bensinpris-sanks-1589/circle-k-stockholm-commons.webp" srcset="/img/articles/bensinpris-sanks-1589/circle-k-stockholm-commons-400.webp 400w, /img/articles/bensinpris-sanks-1589/circle-k-stockholm-commons-800.webp 800w, /img/articles/bensinpris-sanks-1589/circle-k-stockholm-commons-1200.webp 1200w, /img/articles/bensinpris-sanks-1589/circle-k-stockholm-commons.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Circle K-station på Birger Jarlsgatan i Stockholm en snöig vintermorgon." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: I99pema / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="tesla">
-            <a href="/artikel/tesla-semi-brand-i-880-hayward/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Tesla</span></span>
-                <h4>Tesla Semi brann utan krock och stängde motorväg i tio timmar</h4>
-                <p>En Tesla Semi brann den 27 oktober på I-880 i Hayward, utan krock. Föraren klarade sig. Vägen var stängd i tio timmar.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/tesla-semi-brand-i-880-hayward/tesla-semi-press-1.webp" srcset="/img/articles/tesla-semi-brand-i-880-hayward/tesla-semi-press-1-400.webp 400w, /img/articles/tesla-semi-brand-i-880-hayward/tesla-semi-press-1-800.webp 800w, /img/articles/tesla-semi-brand-i-880-hayward/tesla-semi-press-1-1200.webp 1200w, /img/articles/tesla-semi-brand-i-880-hayward/tesla-semi-press-1.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="900" alt="Vit Tesla Semi med släp på en motorväg i ett torrt, kuperat landskap." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Courtesy of Tesla, Inc.</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-04">
-        <h3 class="day__label" id="d-2026-11-04"><time datetime="2026-11-04">Onsdag 4 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/volvo-forsaljning-ras-oktober-2026/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Volvo sålde 16 procent färre bilar i augusti till oktober</h4>
-                <p>Det blev 141 656 bilar, drygt 27 000 färre än i fjol. I Sverige föll oktober med 24 procent, och XC60 gick från 2 011 till 1 026.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/volvo-forsaljning-ras-oktober-2026/volvo-ex60-produktionsstart-press.webp" srcset="/img/articles/volvo-forsaljning-ras-oktober-2026/volvo-ex60-produktionsstart-press-400.webp 400w, /img/articles/volvo-forsaljning-ras-oktober-2026/volvo-ex60-produktionsstart-press-800.webp 800w, /img/articles/volvo-forsaljning-ras-oktober-2026/volvo-ex60-produktionsstart-press-1200.webp 1200w, /img/articles/volvo-forsaljning-ras-oktober-2026/volvo-ex60-produktionsstart-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Mörkgrå Volvo EX60 rullar ut från produktionslinjen vid produktionsstarten 22 april 2026." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Volvo Cars</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/b-korkort-4-25-ton-b1-korkort-15-aringar/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Förslag: B-körkort upp till 4,25 ton för el, gas eller vätgas</h4>
-                <p>En vanlig dieselbil omfattas inte, och du måste ha haft körkortet i två år. Promemorian föreslår också körkort B1 från 15 år, för bilar som går högst 45 km/h.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/b-korkort-4-25-ton-b1-korkort-15-aringar/elbil-med-slap-commons.webp" srcset="/img/articles/b-korkort-4-25-ton-b1-korkort-15-aringar/elbil-med-slap-commons-400.webp 400w, /img/articles/b-korkort-4-25-ton-b1-korkort-15-aringar/elbil-med-slap-commons-800.webp 800w, /img/articles/b-korkort-4-25-ton-b1-korkort-15-aringar/elbil-med-slap-commons-1200.webp 1200w, /img/articles/b-korkort-4-25-ton-b1-korkort-15-aringar/elbil-med-slap-commons.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1061" alt="En vit elbil drar ett släp lastat med mountainbikes på en parkering." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Teknikingman / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/jaguar-type-01-rackvidd-type-00/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Jaguar Type 01 har 1 030 hk, räckvidden blev 720 km</h4>
-                <p>När konceptet visades 2024 lovade Jaguar upp till 770 km. Något svenskt pris finns inte, i Storbritannien börjar bilen på 130 000 pund.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/jaguar-type-01-rackvidd-type-00/jaguar-type-01-sida.webp" srcset="/img/articles/jaguar-type-01-rackvidd-type-00/jaguar-type-01-sida-400.webp 400w, /img/articles/jaguar-type-01-rackvidd-type-00/jaguar-type-01-sida-800.webp 800w, /img/articles/jaguar-type-01-rackvidd-type-00/jaguar-type-01-sida-1200.webp 1200w, /img/articles/jaguar-type-01-rackvidd-type-00/jaguar-type-01-sida.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Silverfärgad Jaguar Type 01 i profil framför en grå betongvägg, med fyra dörrar och stora fälgar." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Jaguar Land Rover</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-03">
-        <h3 class="day__label" id="d-2026-11-03"><time datetime="2026-11-03">Tisdag 3 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="bransle">
-            <a href="/artikel/volkswagen-golf-hybrid-pris-id-golf-pausas/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Bränsle</span></span>
-                <h4>Volkswagen Golf Hybrid kostar från 373 900 kronor i Sverige</h4>
-                <p>De första bilarna väntas under första kvartalet 2027, med nästan 1 500 kronor lägre fordonsskatt per år. Samma dag sa VW att utvecklingen av eldrivna Golf pausas.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/volkswagen-golf-hybrid-pris-id-golf-pausas/vw-golf-t-roc-hybrid-press.webp" srcset="/img/articles/volkswagen-golf-hybrid-pris-id-golf-pausas/vw-golf-t-roc-hybrid-press-400.webp 400w, /img/articles/volkswagen-golf-hybrid-pris-id-golf-pausas/vw-golf-t-roc-hybrid-press-800.webp 800w, /img/articles/volkswagen-golf-hybrid-pris-id-golf-pausas/vw-golf-t-roc-hybrid-press-1200.webp 1200w, /img/articles/volkswagen-golf-hybrid-pris-id-golf-pausas/vw-golf-t-roc-hybrid-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1065" alt="Volkswagen Golf Hybrid och T-Roc Hybrid, pressbild från Volkswagen." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Volkswagen AG</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/mest-salda-elbilen-inte-tesla/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Tesla Model Y föll till elfte plats i Sverige i oktober</h4>
-                <p>Tesla Model Y registrerades i 328 exemplar i Sverige i oktober, mot 2 330 i september. Volvo EX40 ledde med 997 bilar.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/mest-salda-elbilen-inte-tesla/volvo-ex40-commons.webp" srcset="/img/articles/mest-salda-elbilen-inte-tesla/volvo-ex40-commons-400.webp 400w, /img/articles/mest-salda-elbilen-inte-tesla/volvo-ex40-commons-800.webp 800w, /img/articles/mest-salda-elbilen-inte-tesla/volvo-ex40-commons-1200.webp 1200w, /img/articles/mest-salda-elbilen-inte-tesla/volvo-ex40-commons.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1070" alt="Svart Volvo EX40 snett framifrån på en bilutställning, med texten Fully electric på framdörren." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Alexander-93 / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-02">
-        <h3 class="day__label" id="d-2026-11-02"><time datetime="2026-11-02">Måndag 2 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="motorsport">
-            <a href="/artikel/antonelli-yngste-varldsmastare-f1/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Motorsport</span></span>
-                <h4>Kimi Antonelli, 20 år, blev Formel 1:s yngste världsmästare</h4>
-                <p>En tredjeplats i Mexiko räckte för titeln. Det förra rekordet hade Sebastian Vettel, som var 23 år och 134 dagar.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/antonelli-yngste-varldsmastare-f1/antonelli-kina-2026-firande-commons.webp" srcset="/img/articles/antonelli-yngste-varldsmastare-f1/antonelli-kina-2026-firande-commons-400.webp 400w, /img/articles/antonelli-yngste-varldsmastare-f1/antonelli-kina-2026-firande-commons-800.webp 800w, /img/articles/antonelli-yngste-varldsmastare-f1/antonelli-kina-2026-firande-commons-1200.webp 1200w, /img/articles/antonelli-yngste-varldsmastare-f1/antonelli-kina-2026-firande-commons.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Kimi Antonelli står på sin Mercedes och lyfter handen mot hjälmen efter segern i Kinas GP 2026." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Liauzh / Wikimedia Commons (CC BY 4.0)</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/arets-bil-2027-bara-elbilar-volvo-ex60/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>Bara elbilar i Car of the Year 2027, Volvo EX60 är med</h4>
-                <p>Det är första gången på 63 år som alla sju finalister saknar förbränningsmotor. Vinnaren utses 8 januari i Bryssel.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/arets-bil-2027-bara-elbilar-volvo-ex60/volvo-ex60-produktionsstart-press.webp" srcset="/img/articles/arets-bil-2027-bara-elbilar-volvo-ex60/volvo-ex60-produktionsstart-press-400.webp 400w, /img/articles/arets-bil-2027-bara-elbilar-volvo-ex60/volvo-ex60-produktionsstart-press-800.webp 800w, /img/articles/arets-bil-2027-bara-elbilar-volvo-ex60/volvo-ex60-produktionsstart-press-1200.webp 1200w, /img/articles/arets-bil-2027-bara-elbilar-volvo-ex60/volvo-ex60-produktionsstart-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Mörkgrå Volvo EX60 rullar ut från produktionslinjen vid produktionsstarten 22 april 2026." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Volvo Cars</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="trafik-och-sakerhet">
-            <a href="/artikel/polisens-radarbilar-hela-sverige/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Trafik och säkerhet</span></span>
-                <h4>Polisens radarbilar mäter farten framför dig och i mötande körfält</h4>
-                <p>Polisens radarbilar mäter farten framför dig och i mötande körfält, även i farten. Polisen måste stoppa dig, och boten börjar på 1 500 kronor.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/polisens-radarbilar-hela-sverige/volvo-v90-polis-stockholm.webp" srcset="/img/articles/polisens-radarbilar-hela-sverige/volvo-v90-polis-stockholm-400.webp 400w, /img/articles/polisens-radarbilar-hela-sverige/volvo-v90-polis-stockholm-800.webp 800w, /img/articles/polisens-radarbilar-hela-sverige/volvo-v90-polis-stockholm-1200.webp 1200w, /img/articles/polisens-radarbilar-hela-sverige/volvo-v90-polis-stockholm.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="En Volvo V90 i polisens gul och blå märkning kör på en gata vid Sergels torg i Stockholm." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Bene Riobó / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-11-01">
-        <h3 class="day__label" id="d-2026-11-01"><time datetime="2026-11-01">Söndag 1 november</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="tesla">
-            <a href="/artikel/tesla-roadster-avtackad-produktion-2028/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Tesla</span></span>
-                <h4>Vad kostar Tesla Roadster: inget pris, reservation 545 000 kronor</h4>
-                <p>Tesla har inte angett vad Roadster kostar. Att reservera Performance i Sverige kostar 545 000 kronor, varav 55 000 direkt, och det är inte bilens pris.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/tesla-roadster-avtackad-produktion-2028/tesla-roadster-press-2.webp" srcset="/img/articles/tesla-roadster-avtackad-produktion-2028/tesla-roadster-press-2-400.webp 400w, /img/articles/tesla-roadster-avtackad-produktion-2028/tesla-roadster-press-2-800.webp 800w, /img/articles/tesla-roadster-avtackad-produktion-2028/tesla-roadster-press-2-1200.webp 1200w, /img/articles/tesla-roadster-avtackad-produktion-2028/tesla-roadster-press-2.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="933" alt="Tesla Roadster bakifrån med utfälld vinge och vita gasmoln från dysorna under bilen." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Courtesy of Tesla, Inc.</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="elbil">
-            <a href="/artikel/bmw-ix3-m60-highway-assistant-sverige/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Elbil</span></span>
-                <h4>BMW presenterar iX3 M60 med 612 hk, siffrorna är preliminära</h4>
-                <p>BMW anger också 340 km laddning på tio minuter och upp till 754 km räckvidd, ännu utan bindande siffror. Beställning öppnar i slutet av januari 2027.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/bmw-ix3-m60-highway-assistant-sverige/bmw-ix3-m60-press-1.webp" srcset="/img/articles/bmw-ix3-m60-highway-assistant-sverige/bmw-ix3-m60-press-1-400.webp 400w, /img/articles/bmw-ix3-m60-highway-assistant-sverige/bmw-ix3-m60-press-1-800.webp 800w, /img/articles/bmw-ix3-m60-highway-assistant-sverige/bmw-ix3-m60-press-1-1200.webp 1200w, /img/articles/bmw-ix3-m60-highway-assistant-sverige/bmw-ix3-m60-press-1.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Mörkgrön BMW iX3 M60 xDrive snett framifrån på en kurvig kustväg." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: BMW Group</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-10-31">
-        <h3 class="day__label" id="d-2026-10-31"><time datetime="2026-10-31">Lördag 31 oktober</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="tesla">
-            <a href="/artikel/tesla-fsd-sverige-eu-omrostning-december/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Tesla</span></span>
-                <h4>Tio EU-länder tillåter Teslas förarstöd, Sverige gör det inte</h4>
-                <p>Teslas förarstöd är tillåtet i tio EU-länder, senast Lettland den 26 oktober. Vanliga ägare i Sverige får inte slå på det, tidigast 2027.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/tesla-fsd-sverige-eu-omrostning-december/tesla-model-y-press.webp" srcset="/img/articles/tesla-fsd-sverige-eu-omrostning-december/tesla-model-y-press-400.webp 400w, /img/articles/tesla-fsd-sverige-eu-omrostning-december/tesla-model-y-press-800.webp 800w, /img/articles/tesla-fsd-sverige-eu-omrostning-december/tesla-model-y-press-1200.webp 1200w, /img/articles/tesla-fsd-sverige-eu-omrostning-december/tesla-model-y-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="900" alt="Vit Tesla Model Y kör på en landsväg kantad av tallar." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Courtesy of Tesla, Inc.</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/bmw-m3-el-fyra-motorer/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>BMW:s eldrivna M3 får fyra motorer och över 100 kWh</h4>
-                <p>Utvecklingsstyrelsen har kört en förseriebil i Miramas i Frankrike. Bilen får simulerade växlingar men inget fejkat motorljud, och den ska byggas i München.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/bmw-m3-el-fyra-motorer/bmw-m3-el-kamouflage-fram.webp" srcset="/img/articles/bmw-m3-el-fyra-motorer/bmw-m3-el-kamouflage-fram-400.webp 400w, /img/articles/bmw-m3-el-fyra-motorer/bmw-m3-el-kamouflage-fram-800.webp 800w, /img/articles/bmw-m3-el-fyra-motorer/bmw-m3-el-kamouflage-fram-1200.webp 1200w, /img/articles/bmw-m3-el-fyra-motorer/bmw-m3-el-kamouflage-fram.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Den elektriska BMW M3:an i blå, röd och vit kamouflagefoliering snett framifrån i fabrikshallen i München." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: BMW Group</figcaption></figure>
-            </a>
-          </li>
-        </ol>
-      </section>
-      <section class="day" aria-labelledby="d-2026-10-30">
-        <h3 class="day__label" id="d-2026-10-30"><time datetime="2026-10-30">Fredag 30 oktober</time></h3>
-        <ol class="feed">
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/bmw-m350-drift-moment-juli-2027/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>BMW säljer M350 med driftläge som kommer först i juli 2027</h4>
-                <p>Bilen kan skicka all kraft till bakhjulen via skärmen, men funktionen låses upp med en uppdatering. I Sverige kostar M350 xDrive 829 900 kronor.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/bmw-m350-drift-moment-juli-2027/bmw-m350-xdrive-press-1.webp" srcset="/img/articles/bmw-m350-drift-moment-juli-2027/bmw-m350-xdrive-press-1-400.webp 400w, /img/articles/bmw-m350-drift-moment-juli-2027/bmw-m350-xdrive-press-1-800.webp 800w, /img/articles/bmw-m350-drift-moment-juli-2027/bmw-m350-xdrive-press-1-1200.webp 1200w, /img/articles/bmw-m350-drift-moment-juli-2027/bmw-m350-xdrive-press-1.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Röd BMW M350 xDrive snett framifrån i en kurva på en kustväg i solnedgång." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: BMW Group</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/porsche-macan-bensin-namn-2028/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>Porsche: ny bensin- och hybrid-SUV ska heta Macan 2028</h4>
-                <p>Finanschefen Jochen Breckner säger till Der Spiegel att bilen delar namn med el-Macan. Januari till september såldes 27 996 med bensin mot 23 029 med el.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/porsche-macan-bensin-namn-2028/porsche-macan-2021-press.webp" srcset="/img/articles/porsche-macan-bensin-namn-2028/porsche-macan-2021-press-400.webp 400w, /img/articles/porsche-macan-bensin-namn-2028/porsche-macan-2021-press-800.webp 800w, /img/articles/porsche-macan-bensin-namn-2028/porsche-macan-2021-press-1200.webp 1200w, /img/articles/porsche-macan-bensin-namn-2028/porsche-macan-2021-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="900" alt="Två Porsche Macan med bensinmotor av 2021 års modell, en röd och en orange, parkerade framför en byggnad i en bergsdal." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Porsche AG</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="tesla">
-            <a href="/artikel/tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Tesla</span></span>
-                <h4>Teslas batteriingenjör ger Model Y:s batteri betyget D</h4>
-                <p>Teslas ingenjör Robert Sumpf ger Model Y:s inbyggda batteri betyget D. Det var bra för kunden, men dyrt att bygga och serva.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60/tesla-model-y-press.webp" srcset="/img/articles/tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60/tesla-model-y-press-400.webp 400w, /img/articles/tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60/tesla-model-y-press-800.webp 800w, /img/articles/tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60/tesla-model-y-press-1200.webp 1200w, /img/articles/tesla-model-y-strukturellt-batteri-betyg-d-volvo-ex60/tesla-model-y-press.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="900" alt="Vit Tesla Model Y snett framifrån i en ljus studio." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Courtesy of Tesla, Inc.</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="sportbil">
-            <a href="/artikel/aston-martin-valhalla-spider/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Sportbil</span></span>
-                <h4>Aston Martin visar Valhalla Spider: 1 079 hk och 350 km/h</h4>
-                <p>Den öppna laddhybriden har samma drivlina som kupén, och 350 km/h gäller även utan tak. Leveranserna börjar tredje kvartalet 2027.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/aston-martin-valhalla-spider/aston-martin-valhalla-spider-1.webp" srcset="/img/articles/aston-martin-valhalla-spider/aston-martin-valhalla-spider-1-400.webp 400w, /img/articles/aston-martin-valhalla-spider/aston-martin-valhalla-spider-1-800.webp 800w, /img/articles/aston-martin-valhalla-spider/aston-martin-valhalla-spider-1-1200.webp 1200w, /img/articles/aston-martin-valhalla-spider/aston-martin-valhalla-spider-1.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="1067" alt="Silverfärgad Aston Martin Valhalla Spider utan tak i fart på en bergsväg, sedd snett framifrån." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: Aston Martin</figcaption></figure>
-            </a>
-          </li>
-          <li class="item" data-cat="bransle">
-            <a href="/artikel/hvo100-reduktionsplikten-utredning-2031/">
-              <div class="item__text">
-                <span class="meta"><span class="tag">Bränsle</span></span>
-                <h4>Utredning vill att HVO100 beskattas fullt senast 2031</h4>
-                <p>Styrmedelsutredningen föreslår också att reduktionsplikten höjs till 25 procent 2030. Inget är beslutat, remisstiden gick ut den 30 oktober.</p>
-              </div>
-              <figure class="item__img"><img src="/img/articles/hvo100-reduktionsplikten-utredning-2031/hvo100-pris-tankstelle-leu.webp" srcset="/img/articles/hvo100-reduktionsplikten-utredning-2031/hvo100-pris-tankstelle-leu-400.webp 400w, /img/articles/hvo100-reduktionsplikten-utredning-2031/hvo100-pris-tankstelle-leu-800.webp 800w, /img/articles/hvo100-reduktionsplikten-utredning-2031/hvo100-pris-tankstelle-leu-1200.webp 1200w, /img/articles/hvo100-reduktionsplikten-utredning-2031/hvo100-pris-tankstelle-leu.webp 1600w" sizes="(min-width: 48rem) 15rem, 6.5rem" width="1600" height="2133" alt="Prisskylt vid en tankstation i Tyskland där Diesel HVO100 anges bredvid vanlig diesel och bensin." loading="lazy" decoding="async"><figcaption class="item__credit">Foto: PantheraLeo1359531 / Wikimedia Commons (CC BY-SA 4.0)</figcaption></figure>
-            </a>
-          </li>
         </ol>
       </section>
     </div>
+  </section>
+  <section class="archive-cta wrap" aria-labelledby="arkiv-h">
+    <h2 id="arkiv-h">Arkiv</h2>
+    <p>Vill du se äldre nyheter? Alla 84 artiklar finns i arkivet.</p>
+    <p class="more"><a class="btn" href="/arkiv/">Visa alla artiklar</a></p>
   </section>
 </main>
 
@@ -1620,11 +1140,11 @@ transition:color .18s var(--ease),text-decoration-color .18s var(--ease)}
     <p class="site-footer__desc">Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</p>
     <nav class="site-footer__social" aria-label="Sociala medier"><ul><li><a href="https://www.tiktok.com/@motorpuls.se" target="_blank" rel="noopener me" aria-label="Motorpuls på TikTok (öppnas i ny flik)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li></ul></nav>
     <nav class="site-footer__nav" aria-label="Om Motorpuls"><ul><li><a href="/om/">Om Motorpuls</a></li><li><a href="/kontakt/">Kontakt</a></li><li><a href="/om/lukas/">Om Lukas</a></li><li><a href="/integritet/">Integritetspolicy</a></li></ul></nav>
-    <nav class="site-footer__nav site-footer__topics" aria-label="Ämnen"><ul><li><a href="/elbil/">Elbil</a></li><li><a href="/sportbil/">Sportbil</a></li><li><a href="/motorsport/">Motorsport</a></li><li><a href="/bransle/">Bränsle</a></li><li><a href="/trafik-och-sakerhet/">Trafik och säkerhet</a></li><li><a href="/tesla/">Tesla</a></li><li><a href="/sverige/">Sverige</a></li><li><a href="/guider/">Guider</a></li><li><a href="/listor/">Listor</a></li><li><a href="/verktyg/">Verktyg</a></li></ul></nav>
+    <nav class="site-footer__nav site-footer__topics" aria-label="Ämnen"><ul><li><a href="/elbil/">Elbil</a></li><li><a href="/sportbil/">Sportbil</a></li><li><a href="/motorsport/">Motorsport</a></li><li><a href="/bransle/">Bränsle</a></li><li><a href="/trafik-och-sakerhet/">Trafik och säkerhet</a></li><li><a href="/tesla/">Tesla</a></li><li><a href="/sverige/">Sverige</a></li><li><a href="/guider/">Guider</a></li><li><a href="/listor/">Listor</a></li><li><a href="/verktyg/">Verktyg</a></li><li><a href="/arkiv/">Arkiv</a></li></ul></nav>
     <div class="site-footer__rss">
       <a class="rss-link" href="/feed.xml"><svg class="rss-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><rect width="16" height="16" rx="3" fill="#FF5B1F"/><circle cx="4.6" cy="11.4" r="1.5" fill="#0B0D10"/><path d="M3.2 7.1a5.7 5.7 0 0 1 5.7 5.7M3.2 3.6a9.2 9.2 0 0 1 9.2 9.2" fill="none" stroke="#0B0D10" stroke-width="1.8" stroke-linecap="round"/></svg>RSS</a>
       <span class="site-footer__feeds-label" id="rss-kat">RSS per kategori:</span>
-      <ul class="site-footer__feeds" aria-labelledby="rss-kat"><li><a href="/feed/elbil.xml">Elbil</a></li><li><a href="/feed/tesla.xml">Tesla</a></li><li><a href="/feed/trafik-och-sakerhet.xml">Trafik och säkerhet</a></li><li><a href="/feed/guider.xml">Guider</a></li><li><a href="/feed/motorsport.xml">Motorsport</a></li><li><a href="/feed/sportbil.xml">Sportbil</a></li><li><a href="/feed/bransle.xml">Bränsle</a></li><li><a href="/feed/sverige.xml">Sverige</a></li></ul>
+      <ul class="site-footer__feeds" aria-labelledby="rss-kat"><li><a href="/feed/elbil.xml">Elbil</a></li><li><a href="/feed/bransle.xml">Bränsle</a></li><li><a href="/feed/tesla.xml">Tesla</a></li><li><a href="/feed/motorsport.xml">Motorsport</a></li><li><a href="/feed/trafik-och-sakerhet.xml">Trafik och säkerhet</a></li><li><a href="/feed/guider.xml">Guider</a></li><li><a href="/feed/sportbil.xml">Sportbil</a></li><li><a href="/feed/sverige.xml">Sverige</a></li></ul>
     </div>
     <p class="fine">© 2026 Motorpuls<span class="site-footer__contact"> <span aria-hidden="true">·</span> <a href="mailto:hello@motorpuls.se">hello@motorpuls.se</a></span></p>
     </div>

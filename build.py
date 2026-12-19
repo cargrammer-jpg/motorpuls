@@ -1,7 +1,8 @@
 # Bygger Motorpuls från content/articles/*.md. Kör: .venv/bin/python build.py (kräver markdown och pyyaml).
 #
 # Utdata:
-#   index.html                    startsida, riktiga artiklar, nyast först
+#   index.html                    startsida, de HOME_N nyaste artiklarna, nyast först
+#   arkiv/index.html              hela arkivet, alla publicerade artiklar i kronologisk ordning
 #   artikel/<slug>/index.html     en sida per artikel (rena URL:er: /artikel/<slug>/)
 #   404.html, sitemap.xml, robots.txt, feed.xml (RSS, samma artiklar som sitemap)
 #   sitemap-news.xml              Google News-sitemap: bara artiklar publicerade de senaste 2 dygnen (Googles regel),
@@ -60,6 +61,9 @@
 #          artikeln läggs först. Sedan samma kategori (guider räknas som en kategori) och gemensamma taggar, och
 #          till sist de nyaste. Aldrig artikeln själv. Miniatyrerna använder 400 px-varianterna.
 #
+# Senaste nytt: under varje artikel de fem nyaste publicerade artiklarna, utom den aktuella. Listan är
+#          kronologisk (samma ordning som startsidan) och kräver ingen extra JS.
+#
 # sweden:  valfritt, true när nyheten gäller Sverige. Artikeln tas då med i feed/sverige.xml.
 #          Ingen flagga ritas på bilder (varken i HTML eller i bildfilerna). Sidhuvudets flagga
 #          bredvid logotypen är oförändrad.
@@ -99,6 +103,9 @@ DOMAIN = "https://motorpuls.se"
 SITE = "Motorpuls"
 NEWS_LANG = "sv"      # news:language i sitemap-news.xml (ISO 639)
 NEWS_DAYS = 2         # Google: bara artiklar från de senaste två dygnen i news-sitemapen
+HOME_N = 36           # startsidan: de 36 nyaste (1 toppnyhet + 35 i flödet). Resten ligger på /arkiv/
+ARCHIVE_PATH = "/arkiv/"
+LATEST_N = 5          # "Senaste nytt" på artikelsidor: fem nyaste, utom den aktuella
 # Search Console, verifiering med HTML-tagg: klistra in content-värdet från Search Console (bara koden, inte hela
 # taggen). Tom sträng ger ingen tagg. Taggen hamnar bara på startsidan.
 GOOGLE_SITE_VERIFICATION = "1G9pdcpgySoszmWhSPBgBxrvZxkyl6kbvszF7FSnVl4"
@@ -885,7 +892,7 @@ def topics_nav():
     items = ([(TOPICS[k]["path"], TOPICS[k]["name"]) for k in order] + ([(SWEDEN["path"], SWEDEN["name"])] if SWEDEN else [])
              + ([(GUIDE_PATH, GUIDE_NAME)] if GUIDES else [])
              + ([(LISTS_PATH, LISTS_NAME)] if LISTS else [])
-             + [("/verktyg/", "Verktyg")])
+             + [("/verktyg/", "Verktyg"), (ARCHIVE_PATH, "Arkiv")])
     if not items: return ""
     return ('\n    <nav class="site-footer__nav site-footer__topics" aria-label="Ämnen"><ul>'
             + "".join(f'<li><a href="{u}">{esc(n)}</a></li>' for u, n in items) + "</ul></nav>")
@@ -1036,8 +1043,33 @@ def home_ld():
         dict(organization_ld(), description=SITE_DESC)]}
     return '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
 
+def day_feed(arts, heading="h4"):
+    """Flöde grupperat per publiceringsdag, nyast först. heading är rubriknivån på korten."""
+    days, order = {}, []
+    for a in arts:
+        if a["date"] not in days: days[a["date"]] = []; order.append(a["date"])
+        days[a["date"]].append(a)
+    return "".join(f'''
+      <section class="day" aria-labelledby="d-{d.isoformat()}">
+        <h3 class="day__label" id="d-{d.isoformat()}"><time datetime="{d.isoformat()}">{sv_day(d)}</time></h3>
+        <ol class="feed">{"".join(feed_item(a, heading) for a in days[d])}
+        </ol>
+      </section>''' for d in order)
+
+def archive_cta(arts):
+    """Länk till hela arkivet längst ner på startsidan."""
+    n = len(arts)
+    more = f" Alla {n} artiklar finns i arkivet." if n > HOME_N else ""
+    return f'''
+  <section class="archive-cta wrap" aria-labelledby="arkiv-h">
+    <h2 id="arkiv-h">Arkiv</h2>
+    <p>Vill du se äldre nyheter?{more}</p>
+    <p class="more"><a class="btn" href="{ARCHIVE_PATH}">Visa alla artiklar</a></p>
+  </section>'''
+
 def index(arts):
-    first, rest = arts[0], arts[1:]
+    home = arts[:HOME_N]
+    first, rest = home[0], home[1:]
     h = head(f"{SITE}: korta bilnyheter med källor", SITE_DESC, "/", image=DEFAULT_OG,
              preload_img=first["img"], preload_sizes=LEAD_SIZES, feeds=FEEDS, extra=home_ld())
     if rest:
@@ -1047,11 +1079,7 @@ def index(arts):
         side = ""  # one article: the lead card stands alone
     feed = ""
     if rest:
-        # "Alla artiklar" börjar efter toppnyheten: den syns redan stort överst (och bilden laddas då inte två gånger)
-        days, order = {}, []
-        for a in rest:
-            if a["date"] not in days: days[a["date"]] = []; order.append(a["date"])
-            days[a["date"]].append(a)
+        # Flödet börjar efter toppnyheten: den syns redan stort överst (och bilden laddas då inte två gånger)
         cats = []
         for a in rest:
             if (a["cat"], a["category"]) not in cats: cats.append((a["cat"], a["category"]))
@@ -1059,21 +1087,16 @@ def index(arts):
         if len(cats) > 1:
             chips = ('<nav aria-label="Filtrera artiklar"><ul class="chips"><li><button class="chip" type="button" data-filter="alla" aria-pressed="true">Alla</button></li>'
                      + "".join(f'<li><button class="chip" type="button" data-filter="{k}" aria-pressed="false">{esc(v)}</button></li>' for k, v in cats) + "</ul></nav>")
-        sections = "".join(f'''
-      <section class="day" aria-labelledby="d-{d.isoformat()}">
-        <h3 class="day__label" id="d-{d.isoformat()}"><time datetime="{d.isoformat()}">{sv_day(d)}</time></h3>
-        <ol class="feed">{"".join(feed_item(a) for a in days[d])}
-        </ol>
-      </section>''' for d in order)
+        feed_h = "Senaste artiklarna" if len(arts) > HOME_N else "Alla artiklar"
         feed = f'''
   <section class="feed-section" id="flodet" aria-labelledby="feed-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="feed-h">Alla artiklar</h2>
+        <h2 id="feed-h">{feed_h}</h2>
         {chips}
       </div>
       <p id="filter-status" class="visually-hidden" role="status" aria-live="polite"></p>
-      {sections}
+      {day_feed(rest)}
     </div>
   </section>'''
     body = f'''
@@ -1084,8 +1107,39 @@ def index(arts):
       {side}
     </div>{popular_section(arts, {first["slug"]} | {a["slug"] for a in rest[:5]})}
   </div>
-{feed}
+{feed}{archive_cta(arts)}
 </main>{push_box("front")}
+'''
+    return page(h, body)
+
+ARCHIVE_DESC = "Alla Motorpuls artiklar i kronologisk ordning, nyast först. Korta, sakliga bilnyheter med källor."
+
+def archive_page(arts):
+    """Hela arkivet: alla publicerade artiklar, nyast först, med brödsmulor och CollectionPage."""
+    crumbs_html, crumbs_ld = breadcrumbs([("Start", "/"), ("Arkiv", ARCHIVE_PATH)])
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "@id": DOMAIN + ARCHIVE_PATH, "name": f"Arkiv · {SITE}", "description": ARCHIVE_DESC,
+         "url": DOMAIN + ARCHIVE_PATH, "inLanguage": "sv-SE", "isPartOf": {"@id": DOMAIN + "/#website"},
+         "breadcrumb": {k: v for k, v in crumbs_ld.items() if k != "@context"},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(arts),
+                        "itemListElement": [{"@type": "ListItem", "position": i, "url": DOMAIN + a["url"], "name": a["title"]}
+                                            for i, a in enumerate(arts, 1)]}}]}
+    h = head(page_title("Arkiv: alla artiklar"), ARCHIVE_DESC, ARCHIVE_PATH, image=DEFAULT_OG,
+             feeds=FEEDS, extra=ld_script(ld))
+    body = f'''
+<main id="innehall" class="catpage">
+  <div class="wrap">
+    <header class="catpage__head">
+      {crumbs_html}
+      <h1 class="catpage__title">Arkiv</h1>
+      <p class="catpage__dek">{esc(ARCHIVE_DESC)}</p>
+      <p class="rss-row">{RSS_SVG}<span>Prenumerera via RSS:</span> <a href="/feed.xml">Alla nyheter</a></p>
+    </header>
+    <section class="feed-section catpage__list" aria-label="Alla artiklar i arkivet">
+      {day_feed(arts, "h2")}
+    </section>
+  </div>
+</main>
 '''
     return page(h, body)
 
@@ -1233,7 +1287,7 @@ TOPIC_INTRO = {
     "tesla": "Nyheter om Tesla: Model Y, förarstöd, Cybercab och besiktning, med källa på varje påstående.",
 }
 TOPIC_RESERVED = {"artikel", "om", "kontakt", "feed", "img", "css", "js", "fonts", "favicon", "brand", "content", "docs", "data", "drafts",
-                  "tools", "supabase", "push", "nyhetsbrev", "integritet", "prenumeration", GUIDE_KEY, "sverige", "verktyg", "marke", "modell", "listor"}
+                  "tools", "supabase", "push", "nyhetsbrev", "integritet", "prenumeration", GUIDE_KEY, "sverige", "verktyg", "marke", "modell", "listor", "arkiv"}
 TOPICS = {}  # kategori-nyckel -> dict(key, name, path, desc, arts), sätts i main()
 # /sverige/: samlingssida för artiklar med sweden: true (samma mall som ämnessidorna, flödet feed/sverige.xml). Ingen
 # kategori, så nyckeln står kvar i TOPIC_RESERVED. Byggs bara när minst en sådan artikel finns.
@@ -1684,7 +1738,7 @@ def article(a, arts=()):
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 7v4.5M8 4.6v.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
           <p>Texten är skriven med hjälp av AI och faktagranskad mot källorna ovan. <a href="/om/">Så arbetar Motorpuls</a></p>
         </aside>
-{author_box(a["author"])}{push_box("article")}{tag_chips(a)}{rss_row(a)}{ad_slot(ADSENSE_SLOT_END)}{related_section(a, arts, skip=gmatch["slug"] if gmatch else None)}
+{author_box(a["author"])}{push_box("article")}{tag_chips(a)}{rss_row(a)}{ad_slot(ADSENSE_SLOT_END)}{related_section(a, arts, skip=gmatch["slug"] if gmatch else None)}{latest_section(a, arts)}
         <p class="more"><a class="btn" href="/">Fler nyheter på startsidan</a></p>
       </div>
     </article>
@@ -1738,6 +1792,22 @@ def related_section(a, arts, skip=None):
           <h2 id="related-h"><span class="pulse-dot" aria-hidden="true"></span>Läs också</h2>
           <ul class="related__list">{"".join(related_card(b) for b in rel)}
           </ul>
+        </section>'''
+
+def latest_articles(a, arts, n=LATEST_N):
+    """De n nyaste publicerade artiklarna, utom den aktuella. arts är redan nyast först."""
+    return [b for b in arts if b["slug"] != a["slug"]][:n]
+
+def latest_section(a, arts):
+    latest = latest_articles(a, arts)
+    if not latest: return ""
+    items = "".join(
+        f'<li><a href="{b["url"]}">{meta_line(b)}<h3>{nbnum(esc(b["title"]))}</h3></a></li>' for b in latest)
+    return f'''
+        <section class="senaste-nytt" aria-labelledby="senaste-nytt-h">
+          <h2 id="senaste-nytt-h"><span class="pulse-dot" aria-hidden="true"></span>Senaste nytt</h2>
+          <ol>{items}
+          </ol>
         </section>'''
 
 # ---------- märken och modeller ----------
@@ -2381,6 +2451,8 @@ def main():
     # clean old article output so removed articles disappear
     shutil.rmtree(os.path.join(ROOT, "artikel"), ignore_errors=True)
     write("index.html", index(arts))
+    shutil.rmtree(os.path.join(ROOT, "arkiv"), ignore_errors=True)
+    write("arkiv/index.html", archive_page(arts))
     for a in arts: write(f"artikel/{a['slug']}/index.html", article(a, arts))
     shutil.rmtree(os.path.join(ROOT, GUIDE_PATH.strip("/")), ignore_errors=True)  # inga guider: ingen sida
     if GUIDES: write(GUIDE_PATH.lstrip("/") + "index.html", guides_page(GUIDES))
@@ -2399,7 +2471,7 @@ def main():
     for rel, html_ in verktyg.render(sys.modules[__name__]): write(rel, html_)
     write("404.html", notfound())
     write("artikel.html", legacy_artikel_redirect())
-    urls = [("/", arts[0]["date"])] + [(a["url"], a["date"]) for a in arts]
+    urls = [("/", arts[0]["date"]), (ARCHIVE_PATH, arts[0]["date"])] + [(a["url"], a["date"]) for a in arts]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "".join(f"  <url><loc>{DOMAIN}{u}</loc><lastmod>{lastmod(u, arts)}</lastmod></url>\n" for u, d in urls)
           + "".join(f"  <url><loc>{DOMAIN}{t['path']}</loc><lastmod>{lastmod(t['path'], t['arts'])}</lastmod></url>\n" for t in TOPICS.values())
@@ -2438,7 +2510,7 @@ def main():
 def out_dir(o):
     out = os.path.abspath(o)
     top = os.path.relpath(out, ROOT).split(os.sep)[0]
-    if out == ROOT or ROOT.startswith(out + os.sep) or top in PUBLIC_DIRS + ("artikel", "content", "docs", "drafts", "brand", ".git", "listor", "verktyg"):
+    if out == ROOT or ROOT.startswith(out + os.sep) or top in PUBLIC_DIRS + ("artikel", "arkiv", "content", "docs", "drafts", "brand", ".git", "listor", "verktyg"):
         raise SystemExit(f"--out {out}: välj en egen katalog som rensas vid varje bygge (t.ex. _site)")
     return out
 

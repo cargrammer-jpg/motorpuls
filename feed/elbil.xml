@@ -6,8 +6,18 @@
   <link>https://motorpuls.se/</link>
   <description>Artiklar i kategorin Elbil på Motorpuls. Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Mon, 14 Dec 2026 07:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 07:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed/elbil.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Volvo Cars vill sälja fabrik i Kina och 75 procent av Gent till Geely</title>
+    <link>https://motorpuls.se/artikel/volvo-cars-saljer-fabriker-gent-chengdu-geely/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/volvo-cars-saljer-fabriker-gent-chengdu-geely/</guid>
+    <pubDate>Sat, 19 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Elbil</category>
+    <description>Volvo Cars vill sälja hela fabriken i kinesiska Chengdu och 75 procent av fabriken i belgiska Gent till Geelybolag för cirka 6,1 miljarder kronor, om aktieägarna säger ja 2027. Volvo Cars ska fortsätta bygga bilar i båda fabrikerna mot betalning.</description>
+    <enclosure url="https://motorpuls.se/img/og/volvo-cars-saljer-fabriker-gent-chengdu-geely-hel.jpg" length="88806" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/volvo-cars-saljer-fabriker-gent-chengdu-geely-hel.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="88806"/>
+  </item>
   <item>
     <title>BYD förhandlar om att köpa en bilfabrik i Frankrike</title>
     <link>https://motorpuls.se/artikel/byd-hambach-fabrik-frankrike/</link>
