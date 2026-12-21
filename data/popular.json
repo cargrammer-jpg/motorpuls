@@ -1,49 +1,29 @@
 {
-  "updated": "2026-12-14T12:59+01:00",
+  "updated": "2026-12-21T12:59+01:00",
   "source": "umami",
   "articles": [
     {
+      "slug": "mest-salda-elbilen-inte-tesla",
+      "views": 7
+    },
+    {
       "slug": "euro-ncap-dacia-striker-tre-stjarnor-mercedes-vle",
-      "views": 4
+      "views": 3
     },
     {
-      "slug": "bmw-m350-drift-moment-juli-2027",
-      "views": 1
+      "slug": "tesla-cybercab-miami-5-dollar",
+      "views": 3
     },
     {
-      "slug": "e4-forbifart-stockholm-oppnar-6-december",
-      "views": 1
+      "slug": "tesla-shanghai-fem-miljoner-bilar",
+      "views": 2
     },
     {
       "slug": "ferrari-f40-sista-enzo-ferrari",
-      "views": 1
+      "views": 2
     },
     {
-      "slug": "formansvarde-elbil-2027-per-modell",
-      "views": 1
-    },
-    {
-      "slug": "hedin-slutar-salja-byd-arsskiftet",
-      "views": 1
-    },
-    {
-      "slug": "koenigsegg-cc850-aterkallelse-parkeringsbroms",
-      "views": 1
-    },
-    {
-      "slug": "laddkostnad-elbil-hemma-supercharger",
-      "views": 1
-    },
-    {
-      "slug": "lg-energy-solution-cyberattack-fabriker",
-      "views": 1
-    },
-    {
-      "slug": "mest-salda-elbilen-inte-tesla",
-      "views": 1
-    },
-    {
-      "slug": "stellantis-aterkallelse-dorrar-last-krock",
+      "slug": "tesla-assisted-driving-eu-ja-sverige",
       "views": 1
     },
     {
@@ -51,19 +31,39 @@
       "views": 1
     },
     {
-      "slug": "volvo-ex90-akutbil-bromsfel-drammen",
+      "slug": "tesla-fsd-sverige-eu-omrostning-december",
       "views": 1
     },
     {
-      "slug": "vw-12-euro-per-bil-tesla-cam",
+      "slug": "tesla-roadster-avtackad-produktion-2028",
       "views": 1
     },
     {
-      "slug": "yangwang-u9-xtreme-503-kmh",
+      "slug": "tesla-semi-brand-i-880-hayward",
       "views": 1
     },
     {
-      "slug": "bensinpumpar-for-lite-bransle-sverige",
+      "slug": "tesla-supercharger-sverige-symbioen",
+      "views": 1
+    },
+    {
+      "slug": "bmw-m350-drift-moment-juli-2027",
+      "views": 1
+    },
+    {
+      "slug": "byd-privatleasing-black-week",
+      "views": 1
+    },
+    {
+      "slug": "elbilspremien-avslag-naturvardsverket",
+      "views": 1
+    },
+    {
+      "slug": "eu-laddhybrider-utslapp-2030",
+      "views": 1
+    },
+    {
+      "slug": "koenigsegg-65-equity-partners-14-miljarder",
       "views": 1
     }
   ]
