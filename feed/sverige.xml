@@ -6,8 +6,28 @@
   <link>https://motorpuls.se/</link>
   <description>Artiklar i kategorin Sverige på Motorpuls. Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Sat, 19 Dec 2026 07:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 07:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed/sverige.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Tesla börjar sälja eluttagsadapter för 1 350 kronor i januari 2027</title>
+    <link>https://motorpuls.se/artikel/tesla-outlet-adapter-v2l-sverige/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/tesla-outlet-adapter-v2l-sverige/</guid>
+    <pubDate>Sat, 26 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Tesla</category>
+    <description>I januari 2027 börjar Tesla sälja en adapter för 1 350 kronor i Sverige som ger Model 3 och Model Y tillverkade från slutet av 2026 ett 230-voltsuttag på 3,7 kilowatt.</description>
+    <enclosure url="https://motorpuls.se/img/og/tesla-outlet-adapter-v2l-sverige.jpg" length="122398" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/tesla-outlet-adapter-v2l-sverige.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="122398"/>
+  </item>
+  <item>
+    <title>Skatten på bensin och diesel höjs igen den 1 januari 2027</title>
+    <link>https://motorpuls.se/artikel/bransleskatt-hojs-1-januari-2027/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/bransleskatt-hojs-1-januari-2027/</guid>
+    <pubDate>Tue, 22 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Bränsle</category>
+    <description>Den 1 januari 2027 höjs statens skatt på bensin med 10 öre per liter och på diesel med 8,5 öre per liter före moms, visar Skatteverkets nya skattesatser. Med 25 procent moms motsvarar det cirka 13 öre per liter för bensin och 11 öre per liter för diesel.</description>
+    <enclosure url="https://motorpuls.se/img/og/bransleskatt-hojs-1-januari-2027.jpg" length="140351" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/bransleskatt-hojs-1-januari-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="140351"/>
+  </item>
   <item>
     <title>Volvo Cars vill sälja fabrik i Kina och 75 procent av Gent till Geely</title>
     <link>https://motorpuls.se/artikel/volvo-cars-saljer-fabriker-gent-chengdu-geely/</link>

@@ -6,8 +6,18 @@
   <link>https://motorpuls.se/</link>
   <description>Artiklar i kategorin Bränsle på Motorpuls. Korta, sakliga nyheter om elbilar, sportbilar, laddning och förnybara bränslen. Varje text länkar till sina källor.</description>
   <language>sv-SE</language>
-  <lastBuildDate>Thu, 17 Dec 2026 07:00:00 +0100</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 07:00:00 +0100</lastBuildDate>
   <atom:link href="https://motorpuls.se/feed/bransle.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Skatten på bensin och diesel höjs igen den 1 januari 2027</title>
+    <link>https://motorpuls.se/artikel/bransleskatt-hojs-1-januari-2027/</link>
+    <guid isPermaLink="true">https://motorpuls.se/artikel/bransleskatt-hojs-1-januari-2027/</guid>
+    <pubDate>Tue, 22 Dec 2026 07:00:00 +0100</pubDate>
+    <category>Bränsle</category>
+    <description>Den 1 januari 2027 höjs statens skatt på bensin med 10 öre per liter och på diesel med 8,5 öre per liter före moms, visar Skatteverkets nya skattesatser. Med 25 procent moms motsvarar det cirka 13 öre per liter för bensin och 11 öre per liter för diesel.</description>
+    <enclosure url="https://motorpuls.se/img/og/bransleskatt-hojs-1-januari-2027.jpg" length="140351" type="image/jpeg"/>
+    <media:content url="https://motorpuls.se/img/og/bransleskatt-hojs-1-januari-2027.jpg" medium="image" type="image/jpeg" width="1200" height="630" fileSize="140351"/>
+  </item>
   <item>
     <title>EU-parlamentet vill att nya bensinbilar ska få säljas även efter 2035</title>
     <link>https://motorpuls.se/artikel/eu-parlamentet-2035-bensin-diesel/</link>
